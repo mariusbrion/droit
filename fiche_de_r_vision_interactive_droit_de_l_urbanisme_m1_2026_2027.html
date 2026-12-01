@@ -1,0 +1,1881 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fiche de Révision — Droit de l'Urbanisme & PLU(i) (À jour 2026)</title>
+  <!-- Chargement de Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Police Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    /* Animation douce pour les accordéons */
+    .accordion-content {
+      transition: max-height 0.3s ease-out, opacity 0.25s ease-out;
+    }
+    /* Masquer la scrollbar horizontale sur la barre d'onglets mobile */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    /* Style pour les éléments SVG interactifs */
+    .svg-node { cursor: pointer; transition: transform 0.15s ease, filter 0.15s ease; }
+    .svg-node:hover { filter: brightness(0.96); }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-indigo-100 selection:text-indigo-900">
+
+  <!-- EN-TÊTE FIXE -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between py-3 gap-2">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-blue-700 text-white flex items-center justify-center font-extrabold text-lg shadow-sm shrink-0">
+            DU
+          </div>
+          <div>
+            <h1 class="text-base sm:text-lg font-bold text-slate-900 leading-tight">
+              Droit de l'Urbanisme &amp; PLU(i) — Fiche Maîtresse
+            </h1>
+            <p class="text-xs text-slate-500">
+              M1 Urbanisme &amp; Aménagement (AMU) • À jour <span class="font-semibold text-indigo-600">Loi Huwart (nov. 2025)</span> &amp; <span class="font-semibold text-emerald-600">Jurisprudence 2026</span>
+            </p>
+          </div>
+        </div>
+        <!-- Bouton rapide pour déplier/replier les déroulés de l'onglet actif -->
+        <div class="flex items-center gap-2 self-end sm:self-auto">
+          <button id="toggleAllBtn" onclick="toggleAllAccordions()" class="text-xs font-medium px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+            Tout déplier
+          </button>
+          <span class="hidden md:inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-amber-100 text-amber-800">
+            5 modules • 4 outils interactifs
+          </span>
+        </div>
+      </div>
+
+      <!-- NAVIGATION PAR ONGLETS -->
+      <nav class="flex gap-1 overflow-x-auto no-scrollbar pb-0 -mb-px" aria-label="Sections">
+        <button onclick="switchTab('cadre')" id="tab-cadre" class="tab-btn whitespace-nowrap px-4 py-2.5 text-sm font-semibold border-b-2 border-indigo-600 text-indigo-600 transition">
+          1. Cadre, Sources &amp; Failles
+        </button>
+        <button onclick="switchTab('anatomie')" id="tab-anatomie" class="tab-btn whitespace-nowrap px-4 py-2.5 text-sm font-medium border-b-2 border-transparent text-slate-600 hover:text-slate-900 hover:border-slate-300 transition">
+          2. Anatomie du PLU(i) &amp; OAP
+        </button>
+        <button onclick="switchTab('reglement')" id="tab-reglement" class="tab-btn whitespace-nowrap px-4 py-2.5 text-sm font-medium border-b-2 border-transparent text-slate-600 hover:text-slate-900 hover:border-slate-300 transition">
+          3. Zonage &amp; Règlement
+        </button>
+        <button onclick="switchTab('procedures')" id="tab-procedures" class="tab-btn whitespace-nowrap px-4 py-2.5 text-sm font-medium border-b-2 border-transparent text-slate-600 hover:text-slate-900 hover:border-slate-300 transition">
+          4. Élaboration, Évolution &amp; ZAN
+        </button>
+        <button onclick="switchTab('outils')" id="tab-outils" class="tab-btn whitespace-nowrap px-4 py-2.5 text-sm font-semibold border-b-2 border-transparent text-emerald-700 hover:text-emerald-900 hover:border-emerald-300 transition flex items-center gap-1.5">
+          <span>⚡</span> 5. Simulateurs &amp; Quiz
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CONTENU PRINCIPAL -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 pb-20">
+
+    <!-- ===================================================================== -->
+    <!-- ONGLET 1 : CADRE GÉNÉRAL, SOURCES, PRINCIPES ET URBANISME POSTMODERNE -->
+    <!-- ===================================================================== -->
+    <section id="panel-cadre" class="tab-panel space-y-6">
+
+      <!-- Bandeau Synthèse -->
+      <div class="bg-gradient-to-r from-indigo-900 via-indigo-800 to-blue-900 rounded-2xl p-6 text-white shadow-md">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="max-w-3xl">
+            <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-white/15 text-indigo-100 mb-2">Module 1 • Fondamentaux</span>
+            <h2 class="text-xl sm:text-2xl font-bold mb-2">Comprendre la logique du droit de l'urbanisme</h2>
+            <p class="text-sm text-indigo-100 leading-relaxed">
+              Branche du <strong>droit administratif</strong> (prérogatives de puissance publique, juge administratif : TA → CAA → CE), le droit de l'urbanisme régit l'utilisation des sols (L. 101-3). Il a basculé d'un droit « modeste » de police des sols vers un <strong>droit postmoderne</strong> (É. Carpentier) saturé d'objectifs (ZAN, climat, mixité), qui tente de survivre à sa propre complexité par la <em>souplesse</em> (OAP, droit souple) et l'<em>urbanisme dérogatoire</em>.
+            </p>
+          </div>
+          <div class="grid grid-cols-3 gap-2 shrink-0 text-center">
+            <div class="bg-white/10 rounded-xl p-3 backdrop-blur-sm">
+              <div class="text-lg font-extrabold">3</div>
+              <div class="text-[11px] text-indigo-200 leading-tight">Types d'urbanisme</div>
+            </div>
+            <div class="bg-white/10 rounded-xl p-3 backdrop-blur-sm">
+              <div class="text-lg font-extrabold">3</div>
+              <div class="text-[11px] text-indigo-200 leading-tight">Rapports de normes</div>
+            </div>
+            <div class="bg-white/10 rounded-xl p-3 backdrop-blur-sm">
+              <div class="text-lg font-extrabold">2050</div>
+              <div class="text-[11px] text-indigo-200 leading-tight">Cap ZAN</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 1.1 La typologie fondatrice -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
+          <div class="flex items-center justify-between mb-2">
+            <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-indigo-100 text-indigo-800">1. Réglementaire</span>
+            <span class="text-xs text-slate-400 font-mono">La personne publique ENCADRE</span>
+          </div>
+          <p class="text-sm text-slate-600 mb-3">Fixe les règles d'utilisation du sol et de construction (RNU, PLU, Carte communale).</p>
+          <div class="text-xs bg-slate-50 p-2.5 rounded-lg border border-slate-100 text-slate-700">
+            <strong>Limite :</strong> Ne garantit pas que les projets se fassent. Risque de rigidité (« juridisme » des anciens POS).
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
+          <div class="flex items-center justify-between mb-2">
+            <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-amber-100 text-amber-800">2. Opérationnel</span>
+            <span class="text-xs text-slate-400 font-mono">FAIT ou FAIT FAIRE</span>
+          </div>
+          <p class="text-sm text-slate-600 mb-3">La collectivité agit directement sur le foncier pour aménager et équiper des terrains avant de les céder (ex. <strong>ZAC</strong>, L. 311-1).</p>
+          <div class="text-xs bg-slate-50 p-2.5 rounded-lg border border-slate-100 text-slate-700">
+            <strong>Origine :</strong> Approche quantitative d'après-guerre face à l'explosion de la demande de logements.
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm">
+          <div class="flex items-center justify-between mb-2">
+            <span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-emerald-100 text-emerald-800">3. De projet</span>
+            <span class="text-xs text-slate-400 font-mono">IMPULSE, REND POSSIBLE</span>
+          </div>
+          <p class="text-sm text-slate-600 mb-3">Trace une « épure » sans figer les détails trop tôt. Outil phare : les <strong>OAP</strong> (rapport de compatibilité).</p>
+          <div class="text-xs bg-slate-50 p-2.5 rounded-lg border border-slate-100 text-slate-700">
+            <strong>Interface :</strong> Relie la planification réglementaire à la créativité des porteurs de projet.
+          </div>
+        </div>
+      </div>
+
+      <!-- 1.2 Frise historique : Pourquoi on passe d'un modèle à un autre ? -->
+      <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slate-900">Frise évolutive : Pourquoi est-on passé du POS (1967) à la loi Huwart (2025) ?</h3>
+            <p class="text-xs text-slate-500">Cliquez sur une période pour voir les causes du basculement et les failles corrigées (ou créées).</p>
+          </div>
+        </div>
+
+        <!-- Boutons de la frise -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 mb-4">
+          <button onclick="showEra(0)" id="era-btn-0" class="era-btn text-left p-3 rounded-xl border-2 border-indigo-600 bg-indigo-50 transition">
+            <div class="text-xs font-bold text-indigo-700">1967 – 1999</div>
+            <div class="text-xs font-semibold text-slate-900 mt-0.5">L'ère des POS</div>
+          </button>
+          <button onclick="showEra(1)" id="era-btn-1" class="era-btn text-left p-3 rounded-xl border border-slate-200 hover:bg-slate-50 transition">
+            <div class="text-xs font-bold text-slate-500">2000 – 2003</div>
+            <div class="text-xs font-semibold text-slate-900 mt-0.5">SRU : Le PLU</div>
+          </button>
+          <button onclick="showEra(2)" id="era-btn-2" class="era-btn text-left p-3 rounded-xl border border-slate-200 hover:bg-slate-50 transition">
+            <div class="text-xs font-bold text-slate-500">2010 – 2015</div>
+            <div class="text-xs font-semibold text-slate-900 mt-0.5">Grenelle / ALUR</div>
+          </button>
+          <button onclick="showEra(3)" id="era-btn-3" class="era-btn text-left p-3 rounded-xl border border-slate-200 hover:bg-slate-50 transition">
+            <div class="text-xs font-bold text-slate-500">2018 – 2019</div>
+            <div class="text-xs font-semibold text-slate-900 mt-0.5">Loi ELAN</div>
+          </button>
+          <button onclick="showEra(4)" id="era-btn-4" class="era-btn text-left p-3 rounded-xl border border-slate-200 hover:bg-slate-50 transition">
+            <div class="text-xs font-bold text-slate-500">2021 – 2023</div>
+            <div class="text-xs font-semibold text-slate-900 mt-0.5">Climat &amp; ZAN</div>
+          </button>
+          <button onclick="showEra(5)" id="era-btn-5" class="era-btn text-left p-3 rounded-xl border border-slate-200 hover:bg-slate-50 transition">
+            <div class="text-xs font-bold text-rose-600">2025 – 2026</div>
+            <div class="text-xs font-semibold text-slate-900 mt-0.5">Huwart &amp; SVE</div>
+          </button>
+        </div>
+
+        <!-- Détail dynamique de la frise -->
+        <div id="era-display" class="bg-slate-50 rounded-xl p-4 sm:p-5 border border-slate-200">
+          <!-- Rempli par JS -->
+        </div>
+      </div>
+
+      <!-- 1.3 Graphique SVG : Hiérarchie des normes et 3 rapports -->
+      <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-sm">
+        <div class="mb-4">
+          <h3 class="text-lg font-bold text-slate-900">Schéma explicatif : La hiérarchie des normes et les 3 rapports juridiques</h3>
+          <p class="text-xs text-slate-500">Visualisez l'effet « écran » du SCoT et la différence entre Prise en compte, Compatibilité et Conformité.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-start">
+          <!-- SVG Hiérarchie -->
+          <div class="lg:col-span-2 bg-slate-50 rounded-xl p-4 border border-slate-200 overflow-x-auto">
+            <svg viewBox="0 0 720 430" class="w-full h-auto min-w-[520px]" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <marker id="arrow-compat" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#059669" />
+                </marker>
+                <marker id="arrow-pec" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706" />
+                </marker>
+                <marker id="arrow-conf" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#4f46e5" />
+                </marker>
+              </defs>
+
+              <!-- Niveau 1 : Sommet régional / national -->
+              <rect x="20" y="15" width="230" height="62" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+              <text x="135" y="38" text-anchor="middle" font-size="13" font-weight="700" fill="#4c1d95">SRADDET (ou SDRIF, SAR, PADDUC)</text>
+              <text x="135" y="55" text-anchor="middle" font-size="10.5" fill="#5b21b6">Objectifs (PEC) + Règles du fascicule (Compat.)</text>
+              <text x="135" y="69" text-anchor="middle" font-size="9.5" fill="#6d28d9">+ Lois Littoral &amp; Montagne, SDAGE, PGRI (L. 131-1)</text>
+
+              <rect x="275" y="15" width="190" height="62" rx="10" fill="#f3e8ff" stroke="#9333ea" stroke-width="1.5"/>
+              <text x="370" y="40" text-anchor="middle" font-size="12.5" font-weight="700" fill="#581c87">PPA</text>
+              <text x="370" y="57" text-anchor="middle" font-size="10.5" fill="#6b21a8">Plan de protection de l'atmosphère</text>
+
+              <rect x="490" y="15" width="210" height="62" rx="10" fill="#f3e8ff" stroke="#9333ea" stroke-width="1.5"/>
+              <text x="595" y="40" text-anchor="middle" font-size="12.5" font-weight="700" fill="#581c87">SNBC</text>
+              <text x="595" y="57" text-anchor="middle" font-size="10.5" fill="#6b21a8">Stratégie nationale bas-carbone</text>
+
+              <!-- Flèches Niveau 1 -> Niveau 2 -->
+              <!-- SRADDET Fascicule -> SCoT (Compatibilité) -->
+              <line x1="95" y1="77" x2="95" y2="128" stroke="#059669" stroke-width="2" marker-end="url(#arrow-compat)"/>
+              <text x="88" y="106" text-anchor="end" font-size="9.5" font-weight="600" fill="#047857">Fascicule</text>
+              <!-- SRADDET Objectifs -> SCoT (Prise en compte) -->
+              <line x1="175" y1="77" x2="175" y2="128" stroke="#d97706" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrow-pec)"/>
+              <text x="182" y="106" text-anchor="start" font-size="9.5" font-weight="600" fill="#b45309">Objectifs</text>
+
+              <!-- SRADDET -> PCAET -->
+              <path d="M 220 77 L 220 98 L 480 98 L 480 128" fill="none" stroke="#059669" stroke-width="1.8" marker-end="url(#arrow-compat)"/>
+              <!-- PPA -> PCAET -->
+              <path d="M 370 77 L 370 105 L 535 105 L 535 128" fill="none" stroke="#059669" stroke-width="1.8" marker-end="url(#arrow-compat)"/>
+              <!-- SNBC -> PCAET (PEC) -->
+              <line x1="595" y1="77" x2="595" y2="128" stroke="#d97706" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#arrow-pec)"/>
+
+              <!-- Niveau 2 : SCoT & PCAET (même niveau) -->
+              <rect x="40" y="132" width="260" height="62" rx="10" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+              <text x="170" y="155" text-anchor="middle" font-size="13.5" font-weight="800" fill="#064e3b">SCoT (Document intégrateur / écran)</text>
+              <text x="170" y="172" text-anchor="middle" font-size="10.5" fill="#065f46">PAS + DOO • Délai mise en compat. : 3 ans</text>
+              <text x="170" y="186" text-anchor="middle" font-size="9.5" fill="#047857">(ou DUU si périmètre EPCI = SCoT, L. 146-1)</text>
+
+              <!-- SCoT -> PCAET (Prise en compte) -->
+              <line x1="300" y1="163" x2="436" y2="163" stroke="#d97706" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrow-pec)"/>
+              <text x="368" y="155" text-anchor="middle" font-size="9.5" font-weight="600" fill="#b45309">Même niveau (PEC)</text>
+
+              <rect x="440" y="132" width="240" height="62" rx="10" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+              <text x="560" y="156" text-anchor="middle" font-size="13" font-weight="700" fill="#064e3b">PCAET</text>
+              <text x="560" y="173" text-anchor="middle" font-size="10.5" fill="#065f46">Plan climat-air-énergie territorial</text>
+              <text x="560" y="186" text-anchor="middle" font-size="9.5" fill="#047857">Un SCoT peut tenir lieu de PCAET</text>
+
+              <!-- Niveau 3 : Documents sectoriels (PLH, PDM) -->
+              <rect x="240" y="220" width="230" height="52" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+              <text x="355" y="242" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0c4a6e">PLH &amp; Plan de Mobilité (PDM)</text>
+              <text x="355" y="258" text-anchor="middle" font-size="10" fill="#0369a1">PLH = plancher de logements (pas un plafond)</text>
+
+              <!-- SCoT -> PLH/PDM -->
+              <path d="M 195 194 L 195 246 L 236 246" fill="none" stroke="#059669" stroke-width="1.8" marker-end="url(#arrow-compat)"/>
+
+              <!-- Niveau 4 : PLU / PLUi -->
+              <rect x="115" y="295" width="490" height="54" rx="10" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2"/>
+              <text x="360" y="317" text-anchor="middle" font-size="14" font-weight="800" fill="#312e81">PLU / PLUi (PADD + OAP + Règlement)</text>
+              <text x="360" y="335" text-anchor="middle" font-size="10.5" fill="#3730a3">Mise en compat. : 1 an après SCoT (3 ans autres plans) • Sans SCoT : directement soumis à L. 131-1 / L. 131-2</text>
+
+              <!-- Flèches vers PLU -->
+              <path d="M 140 194 L 140 291" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#arrow-compat)"/>
+              <line x1="355" y1="272" x2="355" y2="291" stroke="#059669" stroke-width="2" marker-end="url(#arrow-compat)"/>
+              <path d="M 560 194 L 560 291" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#arrow-compat)"/>
+
+              <!-- Niveau 5 : Autorisations d'urbanisme -->
+              <rect x="160" y="378" width="400" height="42" rx="10" fill="#1e293b" stroke="#0f172a" stroke-width="1.5"/>
+              <text x="360" y="397" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">Autorisations d'urbanisme (PC, DP, PA) &amp; Opérations</text>
+              <text x="360" y="412" text-anchor="middle" font-size="10" fill="#cbd5e1">L. 152-1 : Conformité au Règlement | Compatibilité aux OAP</text>
+
+              <!-- Flèches PLU -> Autorisations -->
+              <line x1="270" y1="349" x2="270" y2="374" stroke="#4f46e5" stroke-width="2.5" marker-end="url(#arrow-conf)"/>
+              <text x="260" y="366" text-anchor="end" font-size="10" font-weight="700" fill="#4338ca">Conformité (Règlement)</text>
+
+              <line x1="450" y1="349" x2="450" y2="374" stroke="#059669" stroke-width="2.5" marker-end="url(#arrow-compat)"/>
+              <text x="460" y="366" text-anchor="start" font-size="10" font-weight="700" fill="#047857">Compatibilité (OAP)</text>
+            </svg>
+          </div>
+
+          <!-- Légende des 3 rapports -->
+          <div class="space-y-3">
+            <div class="p-3.5 rounded-xl bg-indigo-50 border border-indigo-200">
+              <div class="flex items-center gap-2 font-bold text-indigo-900 text-sm">
+                <span class="w-3 h-3 rounded-full bg-indigo-600 inline-block"></span>
+                Conformité (le plus strict)
+              </div>
+              <p class="text-xs text-indigo-800 mt-1">
+                <strong>Interdit tout écart.</strong> Respect scrupuleux point par point, sauf adaptations mineures ou dérogations légales. Ex : Permis de construire vs Règlement du PLU.
+              </p>
+            </div>
+
+            <div class="p-3.5 rounded-xl bg-emerald-50 border border-emerald-200">
+              <div class="flex items-center gap-2 font-bold text-emerald-900 text-sm">
+                <span class="w-3 h-3 rounded-full bg-emerald-600 inline-block"></span>
+                Compatibilité (le plus courant)
+              </div>
+              <p class="text-xs text-emerald-800 mt-1">
+                <strong>Ne pas contredire.</strong> Appréciation globale (non point par point), tolère une marge de liberté tant que les grands objectifs ne sont pas compromis. Ex : PLU vs SCoT ; PC vs OAP.
+              </p>
+            </div>
+
+            <div class="p-3.5 rounded-xl bg-amber-50 border border-amber-200">
+              <div class="flex items-center gap-2 font-bold text-amber-900 text-sm">
+                <span class="w-3 h-3 rounded-full bg-amber-500 inline-block"></span>
+                Prise en compte (le plus souple)
+              </div>
+              <p class="text-xs text-amber-800 mt-1">
+                <strong>Ne pas ignorer.</strong> Autorise des écarts si justifiés ; le juge sanctionne surtout l'absence de référence. Ex : SCoT vs Objectifs du SRADDET ; PCAET vs SCoT.
+              </p>
+            </div>
+
+            <div class="p-3 rounded-xl bg-slate-100 border border-slate-200 text-xs text-slate-700">
+              <strong>⚠️ Outils de l'État :</strong><br/>
+              • <strong>PIG</strong> (L. 102-1) : impose un projet d'utilité publique (le maire garde les PC).<br/>
+              • <strong>OIN</strong> (L. 102-12, ex. Euroméditerranée) : l'État reprend la main (le préfet délivre les PC et crée les ZAC).
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 1.4 Déroulés approfondis : Principes, Failles & Urbanisme Postmoderne -->
+      <div class="space-y-3">
+        <h3 class="text-base font-bold text-slate-900 px-1">Approfondissements, situations concrètes &amp; failles du système</h3>
+
+        <!-- Accordéon 1 : Indépendance des législations -->
+        <div class="accordion bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <button onclick="toggleAccordion(this)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50 transition">
+            <div class="flex items-center gap-3">
+              <span class="w-7 h-7 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center font-bold text-xs shrink-0">A</span>
+              <div>
+                <div class="font-bold text-sm text-slate-900">Indépendance des législations &amp; son effacement procédural</div>
+                <div class="text-xs text-slate-500">Pourquoi un permis de construire ne suffit pas toujours + les 3 canaux de simplification (dont 2025)</div>
+              </div>
+            </div>
+            <span class="accordion-icon text-slate-400 font-bold text-lg transition-transform">+</span>
+          </button>
+          <div class="accordion-content hidden px-5 pb-5 pt-1 text-sm text-slate-700 space-y-3 border-t border-slate-100">
+            <p><strong>Principe :</strong> Lorsque deux polices s'appliquent à un même projet, l'autorisation obtenue au titre de l'une ne vaut pas autorisation au titre de l'autre. <em>Exemples :</em> une usine nécessite un Permis de Construire (urbanisme) + une Autorisation Environnementale (ICPE) ; un monument historique nécessite un PC + autorisation Code du patrimoine.</p>
+            <div class="bg-blue-50 border border-blue-200 rounded-xl p-3.5 text-xs space-y-1.5">
+              <div class="font-bold text-blue-900">Inflexion : Indépendance des fondements, mais dépendance des guichets et calendriers :</div>
+              <p>1. <strong>Guichet unique :</strong> Ordonnance de 2017 fusionnant jusqu'à 8 polices au sein de l'autorisation environnementale unique (DREAL), même si les PC restent déposés en mairie.</p>
+              <p>2. <strong>Instruction commune :</strong> Enquête publique unique ; pour les immeubles inscrits (MH), le PC « tient lieu » d'autorisation patrimoniale dès l'accord de l'ABF (R. 425-30).</p>
+              <p>3. <strong>Alignement des délais :</strong> L. 425-10 (PC/ICPE) et principe général d'alignement de la durée de validité des autorisations connexes sur celle du PC (<strong>Loi Huwart 26 nov. 2025</strong>).</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Accordéon 2 : Droit de propriété, Non-indemnisation & Faille 2025 du délaissement -->
+        <div class="accordion bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <button onclick="toggleAccordion(this)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50 transition">
+            <div class="flex items-center gap-3">
+              <span class="w-7 h-7 rounded-lg bg-rose-100 text-rose-700 flex items-center justify-center font-bold text-xs shrink-0">B</span>
+              <div>
+                <div class="font-bold text-sm text-slate-900">Droit de propriété saisi par l'urbanisme : Non-indemnisation &amp; Faille 2025 du délaissement</div>
+                <div class="text-xs text-slate-500">Art. L. 105-1, Jurisprudence Bitouzet / Château Barrault, et l'affaiblissement majeur du droit de délaissement</div>
+              </div>
+            </div>
+            <span class="accordion-icon text-slate-400 font-bold text-lg transition-transform">+</span>
+          </button>
+          <div class="accordion-content hidden px-5 pb-5 pt-1 text-sm text-slate-700 space-y-3 border-t border-slate-100">
+            <p>Contrairement à l'art. 17 DDHC (« inviolable et sacré ») et 544 C. civ., en droit de l'urbanisme <strong>il n'existe pas de droit de construire</strong> sauf autorisation prévue par les plans. Les <strong>SUP</strong> (plus de 60, ex. PPR, MH) doivent être annexées au PLU ou publiées sur le Géoportail dans l'année pour être opposables (L. 151-43 et L. 152-7).</p>
+            <p><strong>Principe de non-indemnisation (L. 105-1) :</strong> Posé depuis 1935, les servitudes d'urbanisme n'ouvrent droit à <em>aucune indemnité</em> (sinon aucune politique d'urbanisme ne serait finançable, et nul n'a de droit acquis au maintien d'un zonage).</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+              <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200">
+                <div class="font-bold text-slate-900 mb-1">Les exceptions (quasi théoriques)</div>
+                <ul class="list-disc pl-4 space-y-1 text-slate-600">
+                  <li><strong>Textuelles :</strong> atteinte aux droits acquis ou modification de l'état antérieur (quasiment jamais admises). Exception spécifique : sentier des douaniers (littoral).</li>
+                  <li><strong>Prétorienne (CE 1998, <em>Bitouzet</em>) :</strong> « charge spéciale et exorbitante » pour sauver L. 105-1 face à la CEDH. Appliquée positivement <strong>une seule fois</strong> : <em>CE 29 juin 2016, Sté Château Barrault</em> (3 M€ État + 3 M€ commune).</li>
+                </ul>
+              </div>
+              <div class="bg-rose-50 p-3.5 rounded-xl border border-rose-200">
+                <div class="font-bold text-rose-900 mb-1">⚠️ FAILLE MAJEURE (Loi Huwart, 26 nov. 2025) : Le droit de délaissement vidé</div>
+                <p class="text-rose-800 leading-relaxed">
+                  <strong>Situation concrète :</strong> Un propriétaire voit son terrain gelé (ER, ZAC, sursis à statuer). Il met en demeure la commune de l'acheter. Avant 2025, si la commune refusait ou se taisait 1 an, il pouvait saisir le juge de l'expropriation pour forcer l'achat.<br/>
+                  <strong>Depuis nov. 2025 :</strong> Le juge ne peut être saisi qu'en cas de désaccord <em>« sur le prix »</em> (ce qui suppose que la collectivité accepte d'acheter !). Si elle refuse ou se tait :
+                  • Pour un <strong>ER</strong> : la réserve devient caduque au bout d'<strong>1 an et 3 mois</strong>.<br/>
+                  • Pour <strong>ZAC / Sursis / Périmètre d'attente</strong> : aucune caducité automatique ! La servitude reste bloquée sans recours pour forcer la vente.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Accordéon 3 : Droit postmoderne, Objectifs L. 101-2, Pérignon & Eau potable 2025 -->
+        <div class="accordion bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+          <button onclick="toggleAccordion(this)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50 transition">
+            <div class="flex items-center gap-3">
+              <span class="w-7 h-7 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold text-xs shrink-0">C</span>
+              <div>
+                <div class="font-bold text-sm text-slate-900">Droit postmoderne (É. Carpentier), les 8 objectifs (L. 101-2) &amp; Critique de S. Pérignon</div>
+                <div class="text-xs text-slate-500">Injonctions contradictoires, actualisation « eau potable » (déc. 2025), droit souple et urbanisme dérogatoire</div>
+              </div>
+            </div>
+            <span class="accordion-icon text-slate-400 font-bold text-lg transition-transform">+</span>
+          </button>
+          <div class="accordion-content hidden px-5 pb-5 pt-1 text-sm text-slate-700 space-y-3 border-t border-slate-100">
+            <p><strong>Grille de lecture (É. Carpentier, AJDA 2025) :</strong> Depuis la loi SRU (2000), le droit devient <em>postmoderne</em> sur 3 plans : <strong>institutionnel</strong> (décloisonnement, régions/EPCI), <strong>normatif</strong> (participation, souplesse, contrat) et <strong>substantiel</strong> (environnement, sécurité juridique).</p>
+            <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200 text-xs">
+              <div class="font-bold text-slate-900 mb-1.5">Les 8 objectifs de l'article L. 101-2 (opposables aux plans en compatibilité, NON aux PC) :</div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+                <div><strong>1° Équilibre :</strong> « en même temps » (renouvellement, économie d'espace, patrimoine, mobilité) — <em>redevenu un moyen d'annulation redoutable !</em></div>
+                <div><strong>2° Qualité urbaine/paysagère :</strong> entrées de ville (loi Barnier 1995, L. 111-6).</div>
+                <div><strong>3° Mixité sociale &amp; fonctionnelle :</strong> 20-25% logements sociaux (L. 302-5 CCH), « ville du quart d'heure » (PLUb Paris 2024 : seuil baissé à 4 500 m²).</div>
+                <div><strong>4° Sécurité &amp; salubrité :</strong> <span class="text-emerald-700 font-semibold">NOUVEAU (CE 1er déc. 2025, n° 493556)</span> : la rareté de l'eau potable suffit à refuser un PC (R. 111-2) ! (Idem TA Dijon 13 nov. 2025, poulailler).</div>
+                <div><strong>5° Prévention :</strong> risques naturels, miniers, technologiques, nuisances.</div>
+                <div><strong>6° Milieux &amp; 6° bis ZAN :</strong> biodiversité, continuités, ZAN 2050.</div>
+                <div><strong>7° Climat :</strong> GES, EnR, verdissement (CBS, <em>urbascore</em> du PLUb Paris).</div>
+                <div><strong>8° Conception universelle :</strong> société inclusive (handicap).</div>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+              <div class="bg-amber-50 p-3.5 rounded-xl border border-amber-200">
+                <div class="font-bold text-amber-900 mb-1">Critique de Sylvain Pérignon (« Nouvel ordre urbanistique »)</div>
+                <p class="text-amber-900/90">Dénonce la fin d'un « droit modeste » au profit d'une idéologie aux concepts flous (mixité, renouvellement) qui érigent la <strong>densification en dogme</strong> (« une vérité devenue folle » : on passe d'un plafond à une obligation de construire dense).</p>
+              </div>
+              <div class="bg-indigo-50 p-3.5 rounded-xl border border-indigo-200">
+                <div class="font-bold text-indigo-900 mb-1">Droit souple, Contrat &amp; Urbanisme dérogatoire (Conclusion)</div>
+                <p class="text-indigo-900/90">
+                  • <strong>Urbanisme parallèle :</strong> chartes promoteurs (annulables si normatives), pré-instructions par mail (un refus par mail peut être attaquable).<br/>
+                  • <strong>Contrat :</strong> limité à 3 cas (coopération, concessions ZAC, financement PUP/PPA/ORT). Interdit de négocier la règle !<br/>
+                  • <strong>Réaction à l'inflation :</strong> restriction du recours (Loi 2025 : <strong>fin de l'effet interruptif du recours gracieux</strong>, validé CC 20 nov. 2025) et <strong>lois d'exception</strong> (Notre-Dame, JO 2024/2030, Mayotte, <strong>PINM</strong> étendus aux data centers en 2026).
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- ONGLET 2 : ANATOMIE DU PLU(i) & OAP                                   -->
+    <!-- ===================================================================== -->
+    <section id="panel-anatomie" class="tab-panel hidden space-y-6">
+
+      <!-- 2.1 Champ géographique & Intercommunalité -->
+      <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-sm">
+        <h2 class="text-lg font-bold text-slate-900 mb-3">Champ géographique : Du PLU communal au PLUi et au DUU (2025)</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="font-bold text-slate-900 mb-1">Principe : Tout le territoire</div>
+            <p class="text-slate-600">L. 153-1. Exceptions : <strong>PSMV</strong> (sites patrimoniaux remarquables, se substitue au PLU), annulation partielle, fusion d'EPCI, ou PLU infracommunautaires.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-indigo-50 border border-indigo-200">
+            <div class="font-bold text-indigo-900 mb-1">Transfert PLUi (ALUR)</div>
+            <p class="text-indigo-800"><strong>Automatique</strong> pour CU et Métropoles. Pour CC et CA : transfert auto sauf <strong>minorité de blocage</strong> (≥ 25% des communes représentant ≥ 20% de la pop., rejouable après municipales 2026 → 1er janv. 2027).</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-emerald-50 border border-emerald-200">
+            <div class="font-bold text-emerald-900 mb-1">PLUi-H / PLUi-D &amp; Plans de secteur</div>
+            <p class="text-emerald-800">Tient lieu de PLH (bilan à 3 ans) et/ou PDM → ajoute un <strong>POA</strong> (non opposable). <strong>Plan de secteur (L. 151-3) :</strong> règles/OAP par commune dans un PLUi unique (évite annulation totale, L. 600-9). ≠ PLU infracommunautaire (EPCI ≥ 50 communes, L. 154-1).</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-amber-50 border border-amber-200">
+            <div class="font-bold text-amber-900 mb-1">NOUVEAU : Le DUU (L. 146-1)</div>
+            <p class="text-amber-800"><strong>Loi Huwart (2025) :</strong> Document d'Urbanisme Unique valant SCoT + PLUi si leurs périmètres coïncident exactement (comprend un PASI à 20 ans). <em>Faille :</em> décret d'application non paru → impossible à prescrire pour l'instant !</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2.2 Schéma SVG interactif : Imbrication des pièces du PLU(i) -->
+      <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slate-900">Schéma interactif : Imbrication et portée des pièces du PLU(i)</h3>
+            <p class="text-xs text-slate-500">Cliquez sur une pièce du schéma (adapté du Cerema) pour afficher sa fiche réflexe à droite.</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-start">
+          <div class="lg:col-span-2 bg-slate-50 rounded-xl p-4 border border-slate-200 overflow-x-auto">
+            <svg viewBox="0 0 740 380" class="w-full h-auto min-w-[540px]" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <marker id="arr-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#059669"/></marker>
+                <marker id="arr-i" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#4f46e5"/></marker>
+                <marker id="arr-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#64748b"/></marker>
+              </defs>
+
+              <!-- Cadre global PLU(i) -->
+              <rect x="175" y="15" width="380" height="350" rx="14" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6,4"/>
+              <text x="190" y="34" font-size="11" font-weight="700" fill="#64748b">LE DOSSIER DE PLU(i)</text>
+
+              <!-- Cadre Pièces Opposables -->
+              <rect x="330" y="45" width="210" height="245" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="1.8" stroke-dasharray="5,3"/>
+              <text x="435" y="64" text-anchor="middle" font-size="11" font-weight="800" fill="#c2410c">PIÈCES OPPOSABLES AUX TIERS</text>
+
+              <!-- Rapport de présentation -->
+              <g class="svg-node" onclick="selectPluPiece('rp')">
+                <rect x="15" y="45" width="135" height="70" rx="10" fill="#ecfccb" stroke="#65a30d" stroke-width="2"/>
+                <text x="82" y="75" text-anchor="middle" font-size="12" font-weight="800" fill="#365314">Rapport de</text>
+                <text x="82" y="92" text-anchor="middle" font-size="12" font-weight="800" fill="#365314">présentation</text>
+                <text x="82" y="108" text-anchor="middle" font-size="9.5" fill="#4d7c0f">L. 151-4 (Diagnostic)</text>
+              </g>
+              <line x1="150" y1="80" x2="173" y2="80" stroke="#65a30d" stroke-width="2" marker-end="url(#arr-g)"/>
+              <text x="162" y="72" text-anchor="middle" font-size="9.5" font-weight="700" fill="#4d7c0f">Justifie</text>
+
+              <!-- POA -->
+              <g class="svg-node" onclick="selectPluPiece('poa')">
+                <rect x="195" y="65" width="115" height="58" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8"/>
+                <text x="252" y="90" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0c4a6e">POA *</text>
+                <text x="252" y="106" text-anchor="middle" font-size="9.5" fill="#0369a1">PLUi-H / PLUi-D</text>
+              </g>
+
+              <!-- PADD -->
+              <g class="svg-node" onclick="selectPluPiece('padd')">
+                <rect x="195" y="235" width="115" height="72" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+                <text x="252" y="263" text-anchor="middle" font-size="13.5" font-weight="800" fill="#14532d">PADD</text>
+                <text x="252" y="279" text-anchor="middle" font-size="9.5" fill="#15803d">Projet politique</text>
+                <text x="252" y="293" text-anchor="middle" font-size="9" font-weight="700" fill="#166534">Non opposable</text>
+              </g>
+
+              <!-- Commune / EPCI -> PADD -->
+              <rect x="15" y="245" width="135" height="52" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+              <text x="82" y="268" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">Commune / EPCI</text>
+              <text x="82" y="284" text-anchor="middle" font-size="9.5" fill="#64748b">Volonté politique</text>
+              <line x1="150" y1="271" x2="191" y2="271" stroke="#64748b" stroke-width="1.8" marker-end="url(#arr-s)"/>
+
+              <!-- Flèche PADD -> POA & Pièces opposables -->
+              <line x1="252" y1="235" x2="252" y2="127" stroke="#4f46e5" stroke-width="1.8" marker-end="url(#arr-i)"/>
+              <line x1="252" y1="185" x2="326" y2="185" stroke="#4f46e5" stroke-width="1.8" marker-end="url(#arr-i)"/>
+              <text x="246" y="180" text-anchor="end" font-size="9.5" font-weight="600" fill="#4338ca">Mise en œuvre</text>
+
+              <!-- Cohérence Pièces opposables -> PADD -->
+              <path d="M 435 290 L 435 322 L 252 322 L 252 311" fill="none" stroke="#0d9488" stroke-width="1.8" marker-end="url(#arr-g)"/>
+              <text x="345" y="336" text-anchor="middle" font-size="10" font-weight="700" fill="#0f766e">en cohérence (appréciation globale)</text>
+
+              <!-- OAP -->
+              <g class="svg-node" onclick="selectPluPiece('oap')">
+                <rect x="355" y="78" width="160" height="56" rx="10" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+                <text x="435" y="102" text-anchor="middle" font-size="13.5" font-weight="800" fill="#9a3412">OAP</text>
+                <text x="435" y="119" text-anchor="middle" font-size="9.5" fill="#c2410c">Orientations (L. 151-6 s.)</text>
+              </g>
+
+              <!-- Flèche double OAP <-> Règlement -->
+              <line x1="435" y1="134" x2="435" y2="156" stroke="#0284c7" stroke-width="1.8" marker-start="url(#arr-i)" marker-end="url(#arr-i)"/>
+              <text x="444" y="149" font-size="9" font-weight="600" fill="#0369a1">complémentarité</text>
+
+              <!-- Règlement -->
+              <g class="svg-node" onclick="selectPluPiece('reglement')">
+                <rect x="355" y="160" width="160" height="56" rx="10" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+                <text x="435" y="184" text-anchor="middle" font-size="13.5" font-weight="800" fill="#7c2d12">Règlement</text>
+                <text x="435" y="201" text-anchor="middle" font-size="9.5" fill="#9a3412">Écrit + Graphique (L. 151-8)</text>
+              </g>
+
+              <!-- Annexes SUP -->
+              <g class="svg-node" onclick="selectPluPiece('annexes')">
+                <rect x="355" y="232" width="160" height="44" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
+                <text x="435" y="251" text-anchor="middle" font-size="11.5" font-weight="800" fill="#92400e">Annexes (SUP)</text>
+                <text x="435" y="266" text-anchor="middle" font-size="9.5" fill="#b45309">L. 151-43 &amp; L. 152-7</text>
+              </g>
+
+              <!-- Autorisations d'urbanisme -->
+              <rect x="595" y="115" width="130" height="75" rx="12" fill="#059669" stroke="#047857" stroke-width="2"/>
+              <text x="660" y="142" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">Autorisations</text>
+              <text x="660" y="158" text-anchor="middle" font-size="12" font-weight="800" fill="#ffffff">d'urbanisme</text>
+              <text x="660" y="175" text-anchor="middle" font-size="9.5" fill="#d1fae5">PC, DP, PA, ZAC</text>
+
+              <!-- Autorisations -> OAP (Compatibilité) -->
+              <path d="M 660 115 L 660 105 L 519 105" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#arr-g)"/>
+              <text x="588" y="99" text-anchor="middle" font-size="10" font-weight="700" fill="#047857">Compatibilité</text>
+
+              <!-- Autorisations -> Règlement (Conformité) -->
+              <path d="M 660 190 L 660 195 L 519 195" fill="none" stroke="#4f46e5" stroke-width="2.2" marker-end="url(#arr-i)"/>
+              <text x="588" y="209" text-anchor="middle" font-size="10" font-weight="700" fill="#4338ca">Conformité</text>
+            </svg>
+          </div>
+
+          <!-- Panneau détail cliquable -->
+          <div id="plu-piece-detail" class="bg-indigo-50/70 rounded-xl p-4 border border-indigo-200 text-sm space-y-2">
+            <!-- Rempli par JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- 2.3 Point chaud : Contrôle juridictionnel du Rapport de Présentation (2021-2026) -->
+      <div class="accordion bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+        <button onclick="toggleAccordion(this)" class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50 transition">
+          <div class="flex items-center gap-3">
+            <span class="w-7 h-7 rounded-lg bg-rose-100 text-rose-700 flex items-center justify-center font-bold text-xs shrink-0">!</span>
+            <div>
+              <div class="font-bold text-sm text-slate-900">Rapport de présentation &amp; PADD : Le durcissement spectaculaire du contrôle du juge (2021-2026)</div>
+              <div class="text-xs text-slate-500">Pourquoi des métropoles entières (Toulouse, Metz, Montfort 2026) voient leur PLUi annulé en totalité</div>
+            </div>
+          </div>
+          <span class="accordion-icon text-slate-400 font-bold text-lg transition-transform">+</span>
+        </button>
+        <div class="accordion-content hidden px-5 pb-5 pt-2 text-sm text-slate-700 space-y-4 border-t border-slate-100">
+          <p class="text-xs leading-relaxed">
+            Longtemps, le juge ne sanctionnait que les incohérences grossières. Depuis 2021, les TA et CAA contrôlent la <strong>fiabilité, l'actualité et la méthode</strong> des données (INSEE, Observatoire de l'artificialisation). <strong>Pourquoi l'annulation est-elle totale ?</strong> Parce qu'un diagnostic démographique surestimé fausse les besoins en logements et donc les objectifs chiffrés du PADD : le vice touche le PADD, ce qui rend la régularisation par simple modification (L. 600-9) impossible !
+          </p>
+          <div class="overflow-x-auto">
+            <table class="w-full text-xs text-left border-collapse">
+              <thead>
+                <tr class="bg-slate-100 text-slate-700 border-b border-slate-200">
+                  <th class="p-2.5 font-bold">Décision</th>
+                  <th class="p-2.5 font-bold">Document</th>
+                  <th class="p-2.5 font-bold">Faille sanctionnée par le juge</th>
+                  <th class="p-2.5 font-bold">Issue</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100">
+                <tr>
+                  <td class="p-2.5 font-semibold">TA Toulouse 2021 / CAA Bordeaux 2022</td>
+                  <td class="p-2.5">PLUiH Toulouse Métropole</td>
+                  <td class="p-2.5">Consommation passée basée sur des données anciennes extrapolées alors que des chiffres plus récents existaient avant l'approbation.</td>
+                  <td class="p-2.5"><span class="px-2 py-0.5 rounded bg-rose-100 text-rose-800 font-bold">Annulation totale</span></td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">CAA Nantes 2022</td>
+                  <td class="p-2.5">PLU de Fouesnant</td>
+                  <td class="p-2.5">Objectif de croissance élevé malgré une baisse récente de la population (hors « besoins réels »).</td>
+                  <td class="p-2.5"><span class="px-2 py-0.5 rounded bg-rose-100 text-rose-800 font-bold">Annulation totale</span></td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">CAA Nantes 2024</td>
+                  <td class="p-2.5">PLUi-SCoT Questembert</td>
+                  <td class="p-2.5">Données de 2012 pour un plan approuvé en 2019 ; alertes du préfet et de la MRAe ignorées.</td>
+                  <td class="p-2.5"><span class="px-2 py-0.5 rounded bg-rose-100 text-rose-800 font-bold">Annulation totale</span></td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold">TA Strasbourg juill. 2025</td>
+                  <td class="p-2.5">PLUi Metz Métropole</td>
+                  <td class="p-2.5">Consommation passée surestimée par rapport aux données nationales sans justification de méthode.</td>
+                  <td class="p-2.5"><span class="px-2 py-0.5 rounded bg-rose-100 text-rose-800 font-bold">Annulation totale</span></td>
+                </tr>
+                <tr class="bg-rose-50/50">
+                  <td class="p-2.5 font-bold text-rose-900">CAA Nantes 22 juill. 2026</td>
+                  <td class="p-2.5 font-semibold">PLUi Montfort Communauté</td>
+                  <td class="p-2.5">Affichait -5% par rapport à une période ancienne mais impliquait +28% par rapport à la décennie précédente ! <strong>La sobriété foncière devient une exigence autonome</strong> (la croissance démographique ne suffit plus à justifier la consommation d'espace).</td>
+                  <td class="p-2.5"><span class="px-2 py-0.5 rounded bg-rose-600 text-white font-bold">Annulation totale</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="bg-amber-50 border border-amber-200 rounded-xl p-3 text-xs text-amber-900">
+            <strong>⚠️ Effet pervers de la loi Huwart (2025) sur le PADD :</strong> Puisque la révision n'est désormais obligatoire que si l'on modifie les orientations du PADD, les élus sont tentés de rédiger des PADD très vagues pour éviter la révision ultérieure. <em>Mais attention :</em> un PADD trop vague fragilise la cohérence interne et la protection procédurale des ENAF !
+          </div>
+        </div>
+      </div>
+
+      <!-- 2.4 Les 4 (+1) types d'OAP & Complémentarité Règlement / OAP -->
+      <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-sm space-y-4">
+        <div>
+          <h3 class="text-lg font-bold text-slate-900">Les 4 (+1) types d'OAP &amp; leurs pièges juridiques</h3>
+          <p class="text-xs text-slate-500">Contenu obligatoire (Climat 2021) : <strong>Échéancier prévisionnel</strong> d'ouverture des zones AU (L. 151-6-1) + <strong>Continuités écologiques</strong> (L. 151-6-2).</p>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-xs text-left border-collapse">
+            <thead>
+              <tr class="bg-slate-100 text-slate-700 border-b border-slate-200">
+                <th class="p-2.5 font-bold">Type d'OAP</th>
+                <th class="p-2.5 font-bold">Texte</th>
+                <th class="p-2.5 font-bold">Règlement sur le secteur ?</th>
+                <th class="p-2.5 font-bold">Contenu, Exemples &amp; Failles</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              <tr>
+                <td class="p-2.5 font-bold text-indigo-900">1. Sectorielles</td>
+                <td class="p-2.5 font-mono">R. 151-6</td>
+                <td class="p-2.5"><span class="px-2 py-0.5 rounded bg-indigo-100 text-indigo-800 font-semibold">Oui</span> (Conformité + Compatibilité)</td>
+                <td class="p-2.5">Droit commun sur un quartier/entrée de ville (ex : <em>Bordeaux Bassins à Flot, Toulouse Izards, Caen, Salornay</em>). Peut être l'OAP obligatoire d'une zone 1AU.</td>
+              </tr>
+              <tr class="bg-amber-50/40">
+                <td class="p-2.5 font-bold text-amber-900">2. Sans dispositions réglementaires</td>
+                <td class="p-2.5 font-mono">R. 151-8</td>
+                <td class="p-2.5"><span class="px-2 py-0.5 rounded bg-amber-100 text-amber-800 font-semibold">Non</span> (OAP seule en compatibilité)</td>
+                <td class="p-2.5">Zones U et 1AU uniquement. <strong>6 items obligatoires</strong> (insertion, mixité, env./risques, stationnement, TC, voies/réseaux) + schéma + justification au RP (R. 151-2, 5°).<br/>
+                <span class="text-rose-700 font-semibold">⚠️ Failles :</span> 1) Instructeurs habitués à la conformité ; 2) En multi-propriétaires, le 1er opérateur peut « consommer » toute la constructibilité ; 3) Choix opposés : refusé par PLUi Marseille Provence, utilisé en <em>Uoap/AUoap</em> par PLUi Pays d'Aix (Pertuis).</td>
+              </tr>
+              <tr>
+                <td class="p-2.5 font-bold text-emerald-900">3. Thématiques (dont Patrimoniales)</td>
+                <td class="p-2.5 font-mono">R. 151-7<br/>L. 151-6-2</td>
+                <td class="p-2.5"><span class="px-2 py-0.5 rounded bg-indigo-100 text-indigo-800 font-semibold">Oui</span> en principe</td>
+                <td class="p-2.5">Ciblées par objet : continuités écologiques (obligatoire), habitat/mobilité (PLUi-H/D), commerce (sans SCoT), entrées de ville (<em>Limoges Aurence</em>), patrimoine (<em>La Trinité-sur-Mer</em>). Indispensable pour les zones U au RNU (R. 151-19).</td>
+              </tr>
+              <tr class="bg-indigo-50/50">
+                <td class="p-2.5 font-bold text-indigo-900">4. Renouvellement urbain <span class="text-[10px] bg-indigo-600 text-white px-1.5 py-0.5 rounded ml-1">NEW 2025</span></td>
+                <td class="p-2.5 font-mono">L. 151-7-3<br/>OTU : L. 315-1</td>
+                <td class="p-2.5"><span class="px-2 py-0.5 rounded bg-indigo-100 text-indigo-800 font-semibold">Oui</span> en principe</td>
+                <td class="p-2.5"><strong>Loi Huwart (26 nov. 2025) :</strong> Secteurs pavillonnaires et ZAE si besoin identifié. Couplée à une <strong>OTU</strong> (créée par simple délibération).<br/>
+                <span class="text-indigo-800 font-semibold">🔥 Rupture juridique :</span> Permet à la collectivité de modifier les documents d'un lotissement (règlement, cahier des charges) <strong>sans l'accord des colotis</strong> (L. 442-11) pour densifier !</td>
+              </tr>
+              <tr>
+                <td class="p-2.5 font-bold text-slate-800">+ OAP valant création de ZAC</td>
+                <td class="p-2.5 font-mono">L. 151-7-2<br/>R. 151-8-1</td>
+                <td class="p-2.5">Pas de règlement anticipé</td>
+                <td class="p-2.5">Loi ELAN (2018) : l'approbation du PLU crée la ZAC (schéma spatial, programme prévisionnel, taxe d'aménagement). Évite de figer le projet trop tôt.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Accordéon : Limites de normativité & Tableau Règlement vs OAP -->
+        <div class="accordion bg-slate-50 rounded-xl border border-slate-200 overflow-hidden">
+          <button onclick="toggleAccordion(this)" class="w-full px-4 py-3 text-left flex items-center justify-between gap-4 hover:bg-slate-100 transition">
+            <div class="font-bold text-xs sm:text-sm text-slate-900">⚖️ Limites de normativité des OAP &amp; Quand mettre une règle dans le Règlement vs l'OAP ?</div>
+            <span class="accordion-icon text-slate-500 font-bold text-lg">+</span>
+          </button>
+          <div class="accordion-content hidden px-4 pb-4 pt-2 text-xs text-slate-700 space-y-3 border-t border-slate-200">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-2.5">
+              <div class="bg-white p-3 rounded-lg border border-slate-200">
+                <div class="font-bold text-rose-800">1. OAP trop imprécise</div>
+                <p class="mt-1"><strong>CE 8 nov. 2017, <em>Saucier</em> :</strong> Une OAP trop vague pour fonder un refus de PC n'a pas de portée normative → recours irrecevable.</p>
+              </div>
+              <div class="bg-white p-3 rounded-lg border border-slate-200">
+                <div class="font-bold text-rose-800">2. OAP trop précise (servitude lourde)</div>
+                <p class="mt-1"><strong>CE 26 mai 2010, <em>Dos Santos</em> :</strong> Une « zone verte » dessinée en OAP ne peut fonder un refus de PC ; une servitude lourde relève du règlement (Zone N, ER, EBC).</p>
+              </div>
+              <div class="bg-white p-3 rounded-lg border border-slate-200">
+                <div class="font-bold text-indigo-800">3. OAP chiffrée ≠ Règlement</div>
+                <p class="mt-1"><strong>CAA Marseille 3 avr. 2025 :</strong> Même chiffrée, une OAP s'apprécie en <em>compatibilité</em> et non « au mètre près ».</p>
+              </div>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="w-full text-xs text-left border-collapse bg-white rounded-lg overflow-hidden">
+                <thead>
+                  <tr class="bg-slate-200/70 text-slate-800">
+                    <th class="p-2">Sujet</th>
+                    <th class="p-2">Dans le Règlement (Impondérable / Conformité)</th>
+                    <th class="p-2">Dans l'OAP (Souplesse / Compatibilité)</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100">
+                  <tr>
+                    <td class="p-2 font-semibold">Implantation</td>
+                    <td class="p-2">« Les constructions <em>doivent</em> être implantées à l'alignement. »</td>
+                    <td class="p-2">« Privilégieront une implantation dans la continuité de l'existant. »</td>
+                  </tr>
+                  <tr>
+                    <td class="p-2 font-semibold">Hauteur</td>
+                    <td class="p-2">« Ne doit pas excéder 20 mètres. » (Plafond strict par projet)</td>
+                    <td class="p-2">« Hauteur <em>moyenne</em> comprise entre R+3 et R+4. » (Autorise du R+5 si moyenne OK)</td>
+                  </tr>
+                  <tr>
+                    <td class="p-2 font-semibold">Espaces verts</td>
+                    <td class="p-2">Emplacement réservé délimité précisément à la parcelle.</td>
+                    <td class="p-2">Flèche schématique de continuité paysagère au Sud du secteur.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- ONGLET 3 : ZONAGE, SOUS-ZONAGE & RÈGLEMENT                            -->
+    <!-- ===================================================================== -->
+    <section id="panel-reglement" class="tab-panel hidden space-y-6">
+
+      <!-- 3.1 Les 4 Zones (U, AU, A, N) -->
+      <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-sm space-y-4">
+        <div>
+          <h2 class="text-lg font-bold text-slate-900">Les 4 grandes catégories de zones (R. 151-17)</h2>
+          <p class="text-xs text-slate-500">Le règlement (écrit + graphique) est opposable en <strong>conformité</strong>. Contrôle du juge sur le zonage : <strong>erreur manifeste d'appréciation</strong>.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+          <!-- Zone U -->
+          <div class="rounded-2xl border-2 border-indigo-200 bg-indigo-50/40 p-4 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <span class="text-lg font-extrabold text-indigo-800">Zone U</span>
+                <span class="text-[11px] font-mono bg-indigo-100 text-indigo-800 px-2 py-0.5 rounded">R. 151-18</span>
+              </div>
+              <p class="text-xs font-semibold text-indigo-900 mb-2">Urbaine — Lieu prioritaire de densification (ZAN)</p>
+              <ul class="text-xs text-slate-700 space-y-1.5 list-disc pl-4">
+                <li><strong>2 critères alternatifs :</strong> secteur déjà urbanisé <em>OU</em> équipements publics suffisants.</li>
+                <li><strong>Constructible en principe</strong>, mais sans garantie (<em>CE 2021, Avenières</em>) et sans droit à équipement.</li>
+                <li><strong>Refus de PC possibles :</strong> réseaux insuffisants sans délai/maître d'ouvrage (L. 111-11) ou manque d'eau potable (R. 111-2, CE déc. 2025).</li>
+                <li>Renvoi possible au RNU dans les PLUi (R. 151-19).</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Zone AU -->
+          <div class="rounded-2xl border-2 border-amber-200 bg-amber-50/40 p-4 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <span class="text-lg font-extrabold text-amber-800">Zone AU</span>
+                <span class="text-[11px] font-mono bg-amber-100 text-amber-800 px-2 py-0.5 rounded">R. 151-20</span>
+              </div>
+              <p class="text-xs font-semibold text-amber-900 mb-2">À Urbaniser — Friches urbaines possibles (hors ENAF)</p>
+              <ul class="text-xs text-slate-700 space-y-1.5 list-disc pl-4">
+                <li><strong>1AU (souple) :</strong> équipements périphériques <em>existants</em> suffisants → constructible avec OAP (opération d'ensemble ou au fur et à mesure).</li>
+                <li><strong>2AU (stricte) :</strong> réseaux insuffisants → inconstructible. Ouverture par <strong>modification</strong> (depuis Huwart 2025, fin de la règle des 6 ans !) + délibération motivée (L. 153-38).</li>
+                <li><strong>Voie <em>Plaisance-du-Touch</em> (CE 6 déc. 2023) :</strong> règles fixées d'emblée subordonnées à la réalisation des réseaux (sans évolution du PLU).</li>
+              </ul>
+            </div>
+            <div class="mt-3 text-[11px] bg-amber-100/80 text-amber-900 p-2 rounded-lg font-medium">
+              ⚠️ Sans SCoT : urbanisation limitée (L. 142-4). Retard ZAN au 22/02/2028 = gel des PC en AU !
+            </div>
+          </div>
+
+          <!-- Zone A -->
+          <div class="rounded-2xl border-2 border-yellow-300 bg-yellow-50/40 p-4 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <span class="text-lg font-extrabold text-yellow-800">Zone A</span>
+                <span class="text-[11px] font-mono bg-yellow-100 text-yellow-800 px-2 py-0.5 rounded">R. 151-22 / 23</span>
+              </div>
+              <p class="text-xs font-semibold text-yellow-900 mb-2">Agricole — Potentiel apprécié à l'échelle du secteur</p>
+              <ul class="text-xs text-slate-700 space-y-1.5 list-disc pl-4">
+                <li><strong>Inconstructible par principe</strong>, sauf constructions <em>nécessaires à l'exploitation</em> (3 conditions : activité agricole, effective/consistante, indispensable et dimensionnée).</li>
+                <li><strong>Exceptions :</strong> équipements collectifs compatibles, extensions/annexes (L. 151-12), changements de destination désignés (avis conforme CDPENAF) ou <strong>bâtiment inutilisé &gt; 20 ans (L. 152-6-9, Loi 2025)</strong>.</li>
+                <li><strong>STECAL (« pastillage ») :</strong> exceptionnel (avis CDPENAF ; 12% censuré).</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Zone N -->
+          <div class="rounded-2xl border-2 border-emerald-200 bg-emerald-50/40 p-4 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <span class="text-lg font-extrabold text-emerald-800">Zone N</span>
+                <span class="text-[11px] font-mono bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded">R. 151-24 / 25</span>
+              </div>
+              <p class="text-xs font-semibold text-emerald-900 mb-2">Naturelle et forestière — 5 motifs de classement</p>
+              <ul class="text-xs text-slate-700 space-y-1.5 list-disc pl-4">
+                <li><strong>5 motifs :</strong> sites/paysages, forêt, espaces naturels, ressources (captage), risques (inondation).</li>
+                <li><strong>Régime proche de A</strong>, mais 3 différences : admet constructions forestières ; vente de produits agricoles limitée aux zones forestières ; changement de destination soumis à l'avis conforme de la <strong>CDNPS</strong> (et non CDPENAF).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Déroulé Photovoltaïque en zones A et N -->
+        <div class="accordion bg-slate-50 rounded-xl border border-slate-200 overflow-hidden">
+          <button onclick="toggleAccordion(this)" class="w-full px-4 py-3 text-left flex items-center justify-between gap-4 hover:bg-slate-100 transition">
+            <div class="font-bold text-xs sm:text-sm text-slate-900">☀️ Zoom Concret : Le photovoltaïque en zones A et N (Jurisprudence Photosol → Loi APER 2023)</div>
+            <span class="accordion-icon text-slate-500 font-bold text-lg">+</span>
+          </button>
+          <div class="accordion-content hidden px-4 pb-4 pt-2 text-xs text-slate-700 space-y-2 border-t border-slate-200">
+            <p><strong>Pourquoi un changement ?</strong> Les développeurs solaires ciblaient les terres agricoles (moins chères). Sous <em>CE 2017, Photosol</em>, une centrale était un équipement collectif exigeant une activité agricole significative (conflit sur les « moutons alibis »).</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div class="bg-white p-3 rounded-lg border border-emerald-200">
+                <div class="font-bold text-emerald-800">1. Agrivoltaïsme (L. 111-27)</div>
+                <p class="mt-1">Apporte un <strong>service direct</strong> à la production agricole (persiennes anti-canicule sur vergers, trackers anti-gel sur vignes), qui reste l'activité principale. <strong>Réputé nécessaire à l'exploitation</strong>. Avis conforme CDPENAF, réversible, <strong>non compté en ENAF</strong>.</p>
+              </div>
+              <div class="bg-white p-3 rounded-lg border border-amber-200">
+                <div class="font-bold text-amber-800">2. Installations « agri-compatibles » (L. 111-29)</div>
+                <p class="mt-1">Centrales classiques au sol (sans service agronomique direct). Interdites sur terres cultivées : limitées aux <strong>sols incultes listés par le document-cadre départemental</strong> préfectoral. Pour les hangars PV (L. 111-28) : la taille doit répondre au besoin agricole, pas à la surface de panneaux !</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3.2 Sous-zonage (Superpositions graphiques) -->
+      <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-sm space-y-3">
+        <h3 class="text-lg font-bold text-slate-900">Sous-zonage : Les protections et servitudes superposées sur le plan</h3>
+        <div class="overflow-x-auto">
+          <table class="w-full text-xs text-left border-collapse">
+            <thead>
+              <tr class="bg-slate-100 text-slate-700 border-b border-slate-200">
+                <th class="p-2.5 font-bold">Outil / Prescription</th>
+                <th class="p-2.5 font-bold">Zones</th>
+                <th class="p-2.5 font-bold">Régime juridique &amp; Actualisations 2025-2026</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              <tr>
+                <td class="p-2.5 font-bold text-slate-900">Emplacement Réservé (ER) <span class="font-mono font-normal text-slate-500">L. 151-41</span></td>
+                <td class="p-2.5">U, AU, A, N<br/>(U/AU pour logements)</td>
+                <td class="p-2.5">Gèle le terrain (inconstructible sauf précaire) pour voirie, équipement, espace vert/TVB, logement social (<em>CE 2016, Sceaux</em>) ou recul trait de côte. Contrepartie : <strong>droit de délaissement</strong> (affaibli en nov. 2025 : caducité de l'ER à 1 an + 3 mois si la commune refuse/se tait).</td>
+              </tr>
+              <tr>
+                <td class="p-2.5 font-bold text-slate-900">Périmètre d'attente de projet</td>
+                <td class="p-2.5">U, AU</td>
+                <td class="p-2.5">Interdit les constructions au-delà d'un seuil pendant <strong>5 ans max</strong>. Droit de délaissement (mais pas de caducité auto en 2025 !).</td>
+              </tr>
+              <tr>
+                <td class="p-2.5 font-bold text-emerald-900">Espace Boisé Classé (EBC) <span class="font-mono font-normal text-slate-500">L. 113-1</span></td>
+                <td class="p-2.5">Toutes zones</td>
+                <td class="p-2.5">Interdit tout changement d'affectation, rejet de plein droit des défrichements, DP pour coupes. <strong>Loi Huwart 2025 :</strong> sa réduction relève désormais de la simple <strong>modification</strong> (et non plus de la révision !).</td>
+              </tr>
+              <tr>
+                <td class="p-2.5 font-bold text-slate-900">ENS &amp; PEANP (Département)</td>
+                <td class="p-2.5">Hors PLU mais s'imposent</td>
+                <td class="p-2.5"><strong>ENS :</strong> taxe d'aménagement + préemption. <strong>PEANP (L. 113-15) :</strong> terrains exclus de U/AU ; retrait uniquement par <strong>décret</strong> (très protecteur, comme les ZAP agricoles préfectorales).</td>
+              </tr>
+              <tr>
+                <td class="p-2.5 font-bold text-slate-900">Patrimoine &amp; Écologie <span class="font-mono font-normal text-slate-500">L. 151-19 / 23</span></td>
+                <td class="p-2.5">Toutes zones</td>
+                <td class="p-2.5">Plus souple que l'EBC. Entraîne DP pour travaux et permis de démolir. Protège façades, continuités, cœurs d'îlots.</td>
+              </tr>
+              <tr>
+                <td class="p-2.5 font-bold text-indigo-900">Majorations de constructibilité <span class="font-mono font-normal text-slate-500">L. 151-28</span></td>
+                <td class="p-2.5">U, AU</td>
+                <td class="p-2.5">Logement social (+50%), logement intermédiaire (+30%), perf. énergétique (+30%), agrandissement habitation (+20%). <strong>Cumul plafonné à 50%</strong>.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- 3.3 Partie écrite : Le Triptyque (Destinations, Dark Stores, Volumétrie, Pleine terre, Stationnement) -->
+      <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-sm space-y-5">
+        <div>
+          <h3 class="text-lg font-bold text-slate-900">La partie écrite : Le triptyque (Décret 2015) &amp; les notions techniques</h3>
+          <p class="text-xs text-slate-500">Fini les 14 articles obligatoires ! Place aux règles qualitatives, alternatives, graphiques (R. 151-11 à 13) et au principe de liberté (tout ce qui n'est pas interdit est autorisé).</p>
+        </div>
+
+        <!-- Schéma SVG Emprise au sol vs Surface de plancher & Prospect -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <div class="bg-slate-50 rounded-xl p-4 border border-slate-200">
+            <div class="text-xs font-bold text-slate-800 mb-2">Schéma 1 : Emprise au sol (R. 420-1) vs Surface de plancher (R. 111-22)</div>
+            <svg viewBox="0 0 420 185" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+              <!-- Sol -->
+              <line x1="15" y1="150" x2="210" y2="150" stroke="#475569" stroke-width="2"/>
+              <!-- Immeuble en coupe (3 niveaux) -->
+              <rect x="50" y="45" width="110" height="105" fill="#e0e7ff" stroke="#4f46e5" stroke-width="2"/>
+              <line x1="50" y1="80" x2="160" y2="80" stroke="#4f46e5" stroke-width="1.5"/>
+              <line x1="50" y1="115" x2="160" y2="115" stroke="#4f46e5" stroke-width="1.5"/>
+              <!-- Balcon / surplomb -->
+              <rect x="160" y="74" width="22" height="6" fill="#4f46e5"/>
+              <line x1="182" y1="80" x2="182" y2="150" stroke="#ef4444" stroke-width="1.2" stroke-dasharray="3,2"/>
+              <text x="105" y="67" text-anchor="middle" font-size="10" font-weight="700" fill="#312e81">Niveau 3 (SDP)</text>
+              <text x="105" y="102" text-anchor="middle" font-size="10" font-weight="700" fill="#312e81">Niveau 2 (SDP)</text>
+              <text x="105" y="137" text-anchor="middle" font-size="10" font-weight="700" fill="#312e81">Niveau 1 (SDP)</text>
+              <!-- Flèche Emprise au sol -->
+              <line x1="50" y1="164" x2="182" y2="164" stroke="#dc2626" stroke-width="2"/>
+              <text x="116" y="177" text-anchor="middle" font-size="9.5" font-weight="700" fill="#dc2626">Emprise au sol (projection vue du ciel + surplombs)</text>
+
+              <!-- Règle de prospect à droite -->
+              <line x1="240" y1="150" x2="405" y2="150" stroke="#475569" stroke-width="2"/>
+              <line x1="385" y1="25" x2="385" y2="150" stroke="#d97706" stroke-width="2" stroke-dasharray="5,3"/>
+              <text x="385" y="18" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b45309">Limite séparative</text>
+              <rect x="255" y="50" width="75" height="100" fill="#d1fae5" stroke="#059669" stroke-width="2"/>
+              <!-- Hauteur H -->
+              <line x1="246" y1="50" x2="246" y2="150" stroke="#059669" stroke-width="1.8"/>
+              <text x="238" y="103" text-anchor="end" font-size="11" font-weight="800" fill="#047857">H</text>
+              <!-- Distance L -->
+              <line x1="330" y1="138" x2="385" y2="138" stroke="#d97706" stroke-width="2"/>
+              <text x="357" y="132" text-anchor="middle" font-size="10" font-weight="800" fill="#b45309">L ≥ H/2</text>
+              <text x="325" y="170" text-anchor="middle" font-size="9.5" fill="#475569">Règle de prospect (hygiène, soleil)</text>
+            </svg>
+          </div>
+
+          <div class="bg-slate-50 rounded-xl p-4 border border-slate-200">
+            <div class="text-xs font-bold text-slate-800 mb-2">Schéma 2 : Pleine terre vs Espace végétalisé vs Emprise (PLUi MP)</div>
+            <svg viewBox="0 0 420 185" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
+              <!-- Terrain -->
+              <rect x="15" y="110" width="390" height="40" fill="#e2d5c3"/>
+              <!-- Bâtiment -->
+              <rect x="40" y="35" width="105" height="75" fill="#cbd5e1" stroke="#475569" stroke-width="1.8"/>
+              <text x="92" y="75" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e293b">Bâtiment</text>
+              <!-- Parking souterrain sous dalle végétalisée -->
+              <rect x="145" y="102" width="115" height="36" fill="#94a3b8" stroke="#475569" stroke-width="1.5"/>
+              <text x="202" y="124" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">Parking sous dalle</text>
+              <!-- Terre végétale >= 50cm -->
+              <rect x="145" y="88" width="115" height="14" fill="#84cc16"/>
+              <text x="202" y="82" text-anchor="middle" font-size="8.5" font-weight="700" fill="#4d7c0f">Terre ≥ 50cm = Végétalisé</text>
+              <text x="202" y="97" text-anchor="middle" font-size="8" font-weight="700" fill="#1a2e05">PAS pleine terre !</text>
+              <!-- Vraie pleine terre -->
+              <rect x="260" y="102" width="130" height="8" fill="#16a34a"/>
+              <circle cx="325" cy="70" r="18" fill="#22c55e" opacity="0.8"/>
+              <rect x="322" y="88" width="6" height="14" fill="#78350f"/>
+              <text x="325" y="130" text-anchor="middle" font-size="9.5" font-weight="800" fill="#14532d">Vraie pleine terre</text>
+              <text x="325" y="142" text-anchor="middle" font-size="8.5" fill="#166534">(infiltration sans obstacle)</text>
+              <!-- Barres de légende -->
+              <rect x="40" y="158" width="105" height="10" rx="2" fill="#92400e"/>
+              <text x="92" y="180" text-anchor="middle" font-size="9" font-weight="700" fill="#92400e">Emprise au sol</text>
+              <rect x="145" y="158" width="115" height="10" rx="2" fill="#84cc16"/>
+              <text x="202" y="180" text-anchor="middle" font-size="9" font-weight="700" fill="#4d7c0f">Espace végétalisé / CBS</text>
+              <rect x="260" y="158" width="130" height="10" rx="2" fill="#15803d"/>
+              <text x="325" y="180" text-anchor="middle" font-size="9" font-weight="700" fill="#15803d">Pleine terre (ou gravier ≥50%)</text>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Accordéons du Règlement -->
+        <div class="space-y-2.5">
+          <!-- Accordéon : Destinations & Dark Stores -->
+          <div class="accordion bg-slate-50 rounded-xl border border-slate-200 overflow-hidden">
+            <button onclick="toggleAccordion(this)" class="w-full px-4 py-3 text-left flex items-center justify-between gap-4 hover:bg-slate-100 transition">
+              <div class="font-bold text-xs sm:text-sm text-slate-900">📦 Bloc 1 : Les 5 destinations (23 sous-destinations) &amp; la saga des Dark Stores</div>
+              <span class="accordion-icon text-slate-500 font-bold text-lg">+</span>
+            </button>
+            <div class="accordion-content hidden px-4 pb-4 pt-2 text-xs text-slate-700 space-y-3 border-t border-slate-200">
+              <div class="grid grid-cols-1 sm:grid-cols-5 gap-2">
+                <div class="bg-white p-2.5 rounded-lg border border-slate-200">
+                  <div class="font-bold text-emerald-800">1. Agricole &amp; forestière</div>
+                  <p class="text-[11px] mt-1">Exploitation agricole ; Exploitation forestière (2)</p>
+                </div>
+                <div class="bg-white p-2.5 rounded-lg border border-slate-200">
+                  <div class="font-bold text-indigo-800">2. Habitation</div>
+                  <p class="text-[11px] mt-1">Logement (incl. co-living, chambres d'hôtes) ; Hébergement (ex: résidences seniors, hors L. 151-15) (2)</p>
+                </div>
+                <div class="bg-white p-2.5 rounded-lg border border-slate-200">
+                  <div class="font-bold text-amber-800">3. Commerce &amp; services</div>
+                  <p class="text-[11px] mt-1">Artisanat/détail (incl. <strong>drives</strong>), Restauration, Gros, Services avec clientèle, Hôtel, Autres héb. touristiques, Cinéma (7)</p>
+                </div>
+                <div class="bg-white p-2.5 rounded-lg border border-slate-200">
+                  <div class="font-bold text-blue-800">4. Équipements publics</div>
+                  <p class="text-[11px] mt-1">Bureaux public, Techniques, Enseignement/santé, Culture, Sport, <strong>Lieux de culte (2023)</strong>, Autres ERP (7)</p>
+                </div>
+                <div class="bg-white p-2.5 rounded-lg border border-slate-200">
+                  <div class="font-bold text-rose-800">5. Autres activités</div>
+                  <p class="text-[11px] mt-1">Industrie, <strong>Entrepôt (dark stores, data centers)</strong>, Bureau, Congrès, <strong>Cuisine vente en ligne (dark kitchens, 2023)</strong> (5)</p>
+                </div>
+              </div>
+              <div class="bg-rose-50 border border-rose-200 rounded-xl p-3 space-y-1.5">
+                <div class="font-bold text-rose-900">Cas pratique incontournable : La saga des Dark Stores &amp; le contrôle des changements</div>
+                <p><strong>Le problème :</strong> Des entrepôts de livraison rapide s'installaient en pied d'immeuble dans d'anciennes boutiques. S'ils étaient du « commerce de détail », il n'y avait <em>aucun changement de destination</em> donc <strong>aucune formalité</strong> ! La mairie ne pouvait pas les bloquer.</p>
+                <p><strong>La solution en 3 temps :</strong> (1) <strong>CE 23 mars 2023, <em>Frichti</em></strong> : un dark store (sans accueil du public) est un <strong>entrepôt</strong> (dest. 5 → changement de destination = DP obligatoire !). (2) <strong>Décret/Arrêté 22 mars 2023</strong> : grave cette règle dans le marbre et crée la sous-destination « cuisine dédiée à la vente en ligne ». (3) <strong>CE 6 mai 2024, <em>Getir</em></strong> : valide le critère objectif de l'<strong>accueil de la clientèle</strong>. <em>Bonus 2026 :</em> Avis CE 8 avr. 2026 : les <em>drives</em> (commerce de détail) ne bénéficient pas des dérogations à la non-artificialisation (C. com.).</p>
+                <p><strong>⚠️ Piège de rédaction :</strong> Un PLU ne peut pas nommer « dark store » ou « drive » (illégal) ; il doit réglementer la sous-destination « entrepôt » ou « cuisine dédiée à la vente en ligne » et utiliser les <strong>linéaires commerciaux</strong> (L. 151-16).</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Accordéon : Dérogations volumétriques, Hauteur & Stationnement (Loi 2025) -->
+          <div class="accordion bg-slate-50 rounded-xl border border-slate-200 overflow-hidden">
+            <button onclick="toggleAccordion(this)" class="w-full px-4 py-3 text-left flex items-center justify-between gap-4 hover:bg-slate-100 transition">
+              <div class="font-bold text-xs sm:text-sm text-slate-900">🏗️ Blocs 2 &amp; 3 : Hauteur, Dérogations explosives (2025-2026), Stationnement &amp; VRD</div>
+              <span class="accordion-icon text-slate-500 font-bold text-lg">+</span>
+            </button>
+            <div class="accordion-content hidden px-4 pb-4 pt-2 text-xs text-slate-700 space-y-2.5 border-t border-slate-200">
+              <p><strong>Hauteur :</strong> Mesurée depuis le <strong>terrain naturel</strong> avant travaux (exhausser le sol avant le PC pour gagner de la hauteur = fraude, <em>CE 2004, De Ribas</em>). Attention aux règles minimales de hauteur/emprise (densification, R. 151-39 al. 2 : secteurs délimités + justification circonstanciée).</p>
+              <p><strong>Explosion des dérogations (le règlement devient « subsidiaire ») :</strong>
+                • Perf. énergétique / végétalisation / PINM (L. 152-5 à 5-3).
+                • <strong>L. 152-6 généralisé à tout le territoire (Loi Huwart 2025) :</strong> hauteur, gabarit, densité, stationnement, surélévation pour créer des logements.
+                • <strong>Fin de <em>Sekler</em> pour les surélévations (L. 111-35, Loi 2025) :</strong> on ne peut plus refuser une surélévation/transformation limitée au seul motif que le bâtiment existant n'est plus conforme au PLU actuel !
+                • Dérogations de destination : bureau → logement (L. 152-6-5), logement en ZAE (L. 152-6-7), agents publics (L. 152-6-11, loi juin 2026).
+              </p>
+              <p><strong>Stationnement (L. 151-30 à 37 — encadrement renforcé Loi 2025) :</strong>
+                • Réduction d'au moins <strong>30%</strong> (ex-15%) si véhicules électriques/autopartage/covoiturage (L. 151-31).
+                • Périmètre autour des gares/TCSP porté de 500 m à <strong>800 m</strong> : max 1 place/logement (0,5 pour logement aidé).
+                • Aire mutualisée possible pour ≤ 10 logements (L. 151-33) ; obligation vélos obligatoire dès qu'il y a obligation voitures ; aires de livraison (L. 151-33-1).
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- ONGLET 4 : ÉLABORATION, ÉVOLUTION (LOI HUWART 2025) & ZAN             -->
+    <!-- ===================================================================== -->
+    <section id="panel-procedures" class="tab-panel hidden space-y-6">
+
+      <!-- 4.1 Les 8 étapes de l'élaboration -->
+      <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-sm space-y-4">
+        <div>
+          <h2 class="text-lg font-bold text-slate-900">Élaboration du PLU(i) : Les 8 étapes clés (et leurs délais)</h2>
+          <p class="text-xs text-slate-500">La <strong>révision</strong> suit cette même procédure (L. 153-33). Les étapes 1 à 4 préparent le projet ; 5 à 8 le consultent et le rendent exécutoire.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+          <div class="p-3.5 rounded-xl bg-blue-50/70 border border-blue-200">
+            <div class="font-extrabold text-blue-800">1. Prescription &amp; Concertation</div>
+            <p class="text-slate-700 mt-1">Délibération fixant objectifs + modalités de concertation (L. 153-11, L. 103-2). Notification PPA + GPU. <em>(Abrogation L. 600-1 : fin du délai de 6 mois pour les vices de forme par exception).</em></p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-blue-50/70 border border-blue-200">
+            <div class="font-extrabold text-blue-800">2. Association &amp; Éval. env.</div>
+            <p class="text-slate-700 mt-1">Association PPA, porter à connaissance de l'État. <strong>Évaluation environnementale systématique</strong> (R. 104-11). Avis MRAe : <strong>3 mois</strong>.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-blue-50/70 border border-blue-200">
+            <div class="font-extrabold text-blue-800">3. Débat sur le PADD</div>
+            <p class="text-slate-700 mt-1">Au plus tard <strong>2 mois avant l'arrêt</strong> (L. 153-12). Ouvre la possibilité de <strong>sursis à statuer</strong> sur les PC (2 ans, max 3 ans, L. 424-1).</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-blue-50/70 border border-blue-200">
+            <div class="font-extrabold text-blue-800">4. Arrêt du projet</div>
+            <p class="text-slate-700 mt-1">Arrête le projet + tire le bilan de concertation. <strong>PLUi :</strong> si une commune rend un avis défavorable (sous 3 mois) sur ses OAP/règlement → nouvel arrêt à la <strong>majorité des 2/3</strong> !</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-amber-50/70 border border-amber-200">
+            <div class="font-extrabold text-amber-800">5. Avis des PPA &amp; CDPENAF</div>
+            <p class="text-slate-700 mt-1">Délai de <strong>3 mois</strong> (avis réputé favorable à défaut). Sur demande, le préfet juge la sincérité de l'analyse ENAF.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-amber-50/70 border border-amber-200">
+            <div class="font-extrabold text-amber-800">6. Enquête publique ou PPVE</div>
+            <p class="text-slate-700 mt-1">Enquête (≥ 30 j) OU <strong>PPVE</strong> (participation par voie électronique, ≥ 30 j) par décision motivée (L. 153-19). <span class="text-rose-700 font-semibold">Faille :</span> plus de commissaire enquêteur indépendant en PPVE !</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-amber-50/70 border border-amber-200">
+            <div class="font-extrabold text-amber-800">7. Approbation</div>
+            <p class="text-slate-700 mt-1">Vote après conférence intercommunale des maires (L. 153-21). Modifs possibles issues des avis/enquête sans remettre en cause l'économie générale.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-amber-50/70 border border-amber-200">
+            <div class="font-extrabold text-amber-800">8. GPU &amp; Exécutoire</div>
+            <p class="text-slate-700 mt-1">Publication obligatoire sur le <strong>Géoportail (GPU)</strong> + transmission préfet. Exécutoire <strong>immédiatement</strong> si SCoT approuvé ; sinon (ou PLUi-H) après <strong>1 mois</strong> (le préfet peut exiger des modifs, L. 153-25).</p>
+          </div>
+        </div>
+
+        <!-- Sécurisation contentieuse -->
+        <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-200 text-xs flex flex-wrap gap-3 items-center justify-between">
+          <div><strong>🛡️ Sécurisation contentieuse :</strong></div>
+          <span class="px-2.5 py-1 bg-white rounded-lg border border-slate-200"><strong>Danthony (2011) :</strong> vice de procédure sanctionné s'il nuit à l'info ou influe la décision</span>
+          <span class="px-2.5 py-1 bg-white rounded-lg border border-slate-200"><strong>L. 600-9 :</strong> sursis à statuer du juge pour régularisation</span>
+          <span class="px-2.5 py-1 bg-white rounded-lg border border-slate-200"><strong>CC 20 nov. 2025 :</strong> censure de l'obligation de participer pour agir</span>
+        </div>
+      </div>
+
+      <!-- 4.2 La Révolution Loi Huwart (26 mai 2026) : De 4 procédures à 2 -->
+      <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-sm space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <span class="inline-block px-2 py-0.5 rounded bg-rose-100 text-rose-800 text-[11px] font-bold mb-1">RÉFORME MAJEURE • EN VIGUEUR LE 26 MAI 2026</span>
+            <h3 class="text-lg font-bold text-slate-900">Évolution du PLU : De 4 procédures à 2 (Loi Huwart n° 2025-1129)</h3>
+          </div>
+          <button onclick="switchTab('outils')" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-emerald-600 text-white hover:bg-emerald-700 transition self-start">
+            Tester l'arbre décisionnel →
+          </button>
+        </div>
+
+        <!-- Schéma SVG Avant / Après -->
+        <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 overflow-x-auto">
+          <svg viewBox="0 0 700 220" class="w-full h-auto min-w-[520px]" xmlns="http://www.w3.org/2000/svg">
+            <text x="125" y="20" text-anchor="middle" font-size="11.5" font-weight="800" fill="#64748b">AVANT LE 26 MAI 2026 (4 procédures)</text>
+            <text x="530" y="20" text-anchor="middle" font-size="11.5" font-weight="800" fill="#4f46e5">DEPUIS LE 26 MAI 2026 (2 procédures)</text>
+
+            <!-- Gauche : 4 boîtes -->
+            <rect x="20" y="34" width="210" height="34" rx="8" fill="#e2e8f0" stroke="#94a3b8"/>
+            <text x="125" y="55" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155">Modification simplifiée (L. 153-45)</text>
+
+            <rect x="20" y="78" width="210" height="34" rx="8" fill="#e2e8f0" stroke="#94a3b8"/>
+            <text x="125" y="99" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155">Modification droit commun (L. 153-41)</text>
+
+            <rect x="20" y="122" width="210" height="34" rx="8" fill="#e2e8f0" stroke="#94a3b8"/>
+            <text x="125" y="143" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155">Révision allégée (L. 153-34)</text>
+
+            <rect x="20" y="172" width="210" height="36" rx="8" fill="#fed7aa" stroke="#ea580c"/>
+            <text x="125" y="194" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9a3412">Révision générale (L. 153-31)</text>
+
+            <!-- Flèches convergence -->
+            <path d="M 230 51 C 295 51, 295 95, 365 95" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+            <line x1="230" y1="95" x2="365" y2="95" stroke="#2563eb" stroke-width="2.2"/>
+            <path d="M 230 139 C 295 139, 295 95, 365 95" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+            <polygon points="365,89 377,95 365,101" fill="#2563eb"/>
+
+            <line x1="230" y1="190" x2="365" y2="190" stroke="#c2410c" stroke-width="2.5"/>
+            <polygon points="365,184 377,190 365,196" fill="#c2410c"/>
+
+            <!-- Droite : 2 boîtes -->
+            <rect x="380" y="42" width="300" height="108" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+            <text x="530" y="65" text-anchor="middle" font-size="14" font-weight="800" fill="#1e3a8a">MODIFICATION UNIQUE (L. 153-36)</text>
+            <text x="530" y="84" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1d4ed8">Voie normale : dès que le PADD n'est pas changé</text>
+            <text x="530" y="102" text-anchor="middle" font-size="9.5" fill="#334155">✓ Inclut : réduire zone A/N ou EBC, ouvrir AU &gt; 6 ans,</text>
+            <text x="530" y="116" text-anchor="middle" font-size="9.5" fill="#334155">+ Exceptions L. 153-36 (EnR, ZAN, trait de côte, rés. ppale)</text>
+            <text x="530" y="136" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1e40af">Public : Mise à dispo 1 mois (ou PPVE/Enquête si éval. env.)</text>
+
+            <rect x="380" y="164" width="300" height="50" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+            <text x="530" y="185" text-anchor="middle" font-size="13.5" font-weight="800" fill="#9a3412">RÉVISION (L. 153-31)</text>
+            <text x="530" y="203" text-anchor="middle" font-size="10" font-weight="600" fill="#c2410c">Exceptionnelle : UNIQUEMENT si le PADD change !</text>
+          </svg>
+        </div>
+
+        <!-- Tableau comparatif Modification vs Révision -->
+        <div class="overflow-x-auto">
+          <table class="w-full text-xs text-left border-collapse">
+            <thead>
+              <tr class="bg-slate-100 text-slate-700 border-b border-slate-200">
+                <th class="p-2.5 font-bold">Critère</th>
+                <th class="p-2.5 font-bold text-blue-900">Modification unique (L. 153-36)</th>
+                <th class="p-2.5 font-bold text-amber-900">Révision (L. 153-31)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              <tr>
+                <td class="p-2.5 font-semibold">Engagement</td>
+                <td class="p-2.5">Maire ou Président de l'EPCI (pas de délibération de prescription).</td>
+                <td class="p-2.5">Délibération de prescription du conseil (L. 153-32).</td>
+              </tr>
+              <tr>
+                <td class="p-2.5 font-semibold">Évaluation env.</td>
+                <td class="p-2.5">Natura 2000 ou cas par cas (2 mois, R. 104-35). Dispensée si erreur matérielle ou réduction zone U/AU.</td>
+                <td class="p-2.5"><strong>Systématique</strong> (avis MRAe 3 mois).</td>
+              </tr>
+              <tr>
+                <td class="p-2.5 font-semibold">Débat PADD / Arrêt</td>
+                <td class="p-2.5"><strong>Non.</strong> (Sauf délibération motivée L. 153-38 si ouverture AU).</td>
+                <td class="p-2.5"><strong>Oui</strong> (Débat ≥ 2 mois avant arrêt + arrêt).</td>
+              </tr>
+              <tr>
+                <td class="p-2.5 font-semibold">Participation public</td>
+                <td class="p-2.5"><strong>Mise à disposition 1 mois</strong> par défaut ; <strong>PPVE ou Enquête</strong> obligatoire si évaluation environnementale.</td>
+                <td class="p-2.5">Enquête publique (≥ 30 j) ou PPVE motivée (≥ 30 j).</td>
+              </tr>
+              <tr>
+                <td class="p-2.5 font-semibold">Durée observée</td>
+                <td class="p-2.5 font-bold text-blue-700">≈ 2-3 mois (min. légal) | 4 à 18 mois en pratique</td>
+                <td class="p-2.5 font-bold text-amber-700">≈ 8-9 mois (min. légal) | 2 à 5 ans en pratique</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-xs text-slate-600">
+          <strong>À côté :</strong> Les <strong>mises en compatibilité</strong> subsistent : avec un document supérieur (3 ans, ou 1 an après SCoT, L. 131-7), avec un projet (DUP, Déclaration de projet, Procédure intégrée → enquête publique unique, pas de PPVE), ou un <strong>PINM</strong> (préfet pilote, décret déc. 2025).
+        </p>
+      </div>
+
+      <!-- 4.3 Zoom ZAN (Trajectoire 2021-2050) -->
+      <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-sm space-y-4">
+        <div>
+          <h3 class="text-lg font-bold text-slate-900">Trajectoire ZAN (Zéro Artificialisation Nette) : Méthode, Calendrier &amp; Outils</h3>
+          <p class="text-xs text-slate-500">Loi Climat (2021) + Loi ZAN (2023). Objectif : stopper l'artificialisation nette en 2050 (déjà 9 à 10% du territoire artificialisé).</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+          <div class="p-4 rounded-xl bg-emerald-50 border border-emerald-200 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-extrabold text-emerald-900 text-sm">Phase 1 : 2021 – 2031 (Le FLUX)</span>
+              <span class="px-2 py-0.5 rounded bg-emerald-200 text-emerald-900 font-bold">-50% d'ENAF</span>
+            </div>
+            <p class="text-emerald-900/90"><strong>Ce qu'on mesure :</strong> la consommation réelle d'ENAF (création/extension effective d'espaces urbanisés, <em>indépendante du zonage PLU</em>, CE 24 juill. 2025) par rapport à 2011-2021 (243 136 ha).</p>
+            <p class="text-emerald-900/90"><strong>Source :</strong> Fichiers fonciers fiscaux (DGFiP / Cerema, plateforme <em>MonDiagArtif</em>).</p>
+            <p class="text-emerald-900/90"><strong>Garanties 2023 :</strong> Garantie rurale d'<strong>1 ha</strong> par commune ; grands projets nationaux mutualisés à part.</p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-indigo-50 border border-indigo-200 space-y-2">
+            <div class="flex items-center justify-between">
+              <span class="font-extrabold text-indigo-900 text-sm">Phase 2 : 2031 – 2050 (Le SOLDE / STOCK)</span>
+              <span class="px-2 py-0.5 rounded bg-indigo-200 text-indigo-900 font-bold">ZAN en 2050</span>
+            </div>
+            <p class="text-indigo-900/90"><strong>Ce qu'on mesure :</strong> Artificialisation constatée <strong>moins</strong> renaturation (solde net). Nomenclature R. 101-1 : 8 catégories (5 artificialisées dont jardins/pelouses résidentielles !, 3 non artificialisées).</p>
+            <p class="text-indigo-900/90"><strong>Source :</strong> Bascule vers la cartographie fine <strong>OCS GE (IGN)</strong> (déploiement 2025-2026).</p>
+            <p class="text-indigo-900/90"><strong>Contestation :</strong> PPL <em>TRACE</em> (déposée mars 2025) visant des trajectoires négociées localement.</p>
+          </div>
+        </div>
+
+        <!-- Calendrier des reports & Sanctions -->
+        <div class="bg-slate-50 rounded-xl p-4 border border-slate-200 text-xs">
+          <div class="font-bold text-slate-900 mb-2">📅 Calendrier en cascade (après reports de 2022 et 2023) &amp; Sanctions :</div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div class="bg-white p-3 rounded-lg border border-slate-200">
+              <div class="font-bold text-slate-800">1. SRADDET (Région)</div>
+              <div class="text-indigo-700 font-bold">22 novembre 2024</div>
+              <p class="text-slate-600 mt-1">Intègre la trajectoire territorialisée.</p>
+            </div>
+            <div class="bg-white p-3 rounded-lg border border-slate-200">
+              <div class="font-bold text-slate-800">2. SCoT</div>
+              <div class="text-indigo-700 font-bold">22 février 2027</div>
+              <p class="text-slate-600 mt-1"><strong>Sanction :</strong> suspension des ouvertures à l'urbanisation (L. 142-4).</p>
+            </div>
+            <div class="bg-white p-3 rounded-lg border border-rose-200">
+              <div class="font-bold text-slate-800">3. PLU(i) &amp; Cartes comm.</div>
+              <div class="text-rose-700 font-bold">22 février 2028</div>
+              <p class="text-slate-600 mt-1"><strong>Sanction :</strong> aucune autorisation (PC) délivrable en zone AU !</p>
+            </div>
+          </div>
+          <p class="mt-3 text-slate-700"><strong>Outils opérationnels du maire :</strong> <strong>Sursis à statuer ZAN</strong> (si un projet consomme trop d'ENAF, ouvre droit au délaissement) et <strong>Droit de préemption ZAN</strong> (L. 211-1-1, friches et renaturation).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- ONGLET 5 : OUTILS INTERACTIFS, SIMULATEURS & QUIZ                     -->
+    <!-- ===================================================================== -->
+    <section id="panel-outils" class="tab-panel hidden space-y-6">
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+        <!-- OUTIL 1 : Arbre décisionnel Révision vs Modification (Post-Huwart 2026) -->
+        <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-sm space-y-4">
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-lg bg-indigo-100 text-indigo-700 flex items-center justify-center font-bold">1</span>
+            <div>
+              <h3 class="text-base font-bold text-slate-900">Simulateur : Révision ou Modification ?</h3>
+              <p class="text-xs text-slate-500">Applique la réforme de la loi Huwart (en vigueur le 26 mai 2026)</p>
+            </div>
+          </div>
+
+          <div class="space-y-3 text-sm">
+            <div>
+              <label class="block text-xs font-bold text-slate-700 mb-1">Étape 1 : Votre projet change-t-il les orientations du PADD ?</label>
+              <select id="sim-padd" onchange="runEvolutionSim()" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs bg-slate-50 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                <option value="non">Non (ex : réduire zone A/N ou EBC, ouvrir zone AU &gt; 6 ans, changer une règle)</option>
+                <option value="oui">Oui, il remet en cause une orientation générale du PADD</option>
+              </select>
+            </div>
+
+            <div id="sim-exc-wrap" class="hidden">
+              <label class="block text-xs font-bold text-slate-700 mb-1">Étape 2 : S'agit-il d'une exception de l'article L. 153-36 ?</label>
+              <select id="sim-exc" onchange="runEvolutionSim()" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs bg-slate-50 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                <option value="non">Non (changement politique général du PADD)</option>
+                <option value="oui">Oui (soutien EnR, résidence principale, recul trait de côte, ou intégration ZAN)</option>
+              </select>
+            </div>
+
+            <div id="sim-env-wrap">
+              <label class="block text-xs font-bold text-slate-700 mb-1">Étape 2 : Le projet est-il soumis à évaluation environnementale ?</label>
+              <select id="sim-env" onchange="runEvolutionSim()" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-xs bg-slate-50 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                <option value="non">Non (ou dispensé : erreur matérielle / réduction zone U ou AU)</option>
+                <option value="oui">Oui (Natura 2000 ou suite à examen au cas par cas)</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="sim-evo-result" class="rounded-xl p-4 border text-xs space-y-1.5">
+            <!-- Rempli par JS -->
+          </div>
+        </div>
+
+        <!-- OUTIL 2 : Simulateur Changement de destination (PC / DP / Rien) -->
+        <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-sm space-y-4">
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold">2</span>
+            <div>
+              <h3 class="text-base font-bold text-slate-900">Simulateur : Changement de destination</h3>
+              <p class="text-xs text-slate-500">Testez les 5 destinations, les 23 sous-destinations &amp; le cas des Dark Stores</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+            <div>
+              <label class="block font-bold text-slate-700 mb-1">Usage actuel (Départ)</label>
+              <select id="dest-from" onchange="runDestSim()" class="w-full rounded-xl border border-slate-300 px-3 py-2 bg-slate-50">
+                <option value="commerce|Boulangerie / Boutique">Boulangerie / Boutique (Commerce détail)</option>
+                <option value="commerce|Restaurant">Restaurant (Restauration)</option>
+                <option value="autres|Bureau">Bureau</option>
+                <option value="autres|Entrepôt">Entrepôt / Dark Store</option>
+                <option value="habitation|Logement">Logement</option>
+                <option value="agricole|Bâtiment agricole">Bâtiment agricole</option>
+              </select>
+            </div>
+            <div>
+              <label class="block font-bold text-slate-700 mb-1">Usage projeté (Arrivée)</label>
+              <select id="dest-to" onchange="runDestSim()" class="w-full rounded-xl border border-slate-300 px-3 py-2 bg-slate-50">
+                <option value="autres|Dark Store (Entrepôt)">Dark Store (Entrepôt)</option>
+                <option value="autres|Dark Kitchen (Cuisine vente en ligne)">Dark Kitchen (Cuisine vente en ligne)</option>
+                <option value="commerce|Restaurant">Restaurant</option>
+                <option value="commerce|Drive (Commerce détail)">Drive avec retrait client</option>
+                <option value="habitation|Logement">Logement</option>
+                <option value="habitation|Résidence seniors (Hébergement)">Résidence seniors (Hébergement)</option>
+              </select>
+            </div>
+          </div>
+
+          <label class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 border border-slate-200 cursor-pointer text-xs">
+            <input type="checkbox" id="dest-travaux" onchange="runDestSim()" class="w-4 h-4 rounded text-indigo-600 focus:ring-indigo-500"/>
+            <span class="font-medium text-slate-800">Travaux modifiant les <strong>structures porteuses</strong> ou la <strong>façade</strong></span>
+          </label>
+
+          <div id="sim-dest-result" class="rounded-xl p-4 border text-xs space-y-1.5">
+            <!-- Rempli par JS -->
+          </div>
+        </div>
+
+      </div>
+
+      <!-- OUTIL 3 : Calculateur Emprise au sol & Surface de plancher -->
+      <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-sm space-y-4">
+        <div class="flex items-center gap-2.5">
+          <span class="w-8 h-8 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center font-bold">3</span>
+          <div>
+            <h3 class="text-base font-bold text-slate-900">Calculateur pédagogique : Emprise au sol vs Surface de plancher (Cas PLUi)</h3>
+            <p class="text-xs text-slate-500">Ajustez les curseurs pour voir ce qui compte dans l'emprise (ex : piscine &gt; 60 cm) et vérifier la conformité au règlement.</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
+          <div class="space-y-3 text-xs">
+            <div>
+              <div class="flex justify-between font-semibold mb-1"><span>Surface du terrain</span><span id="val-terrain" class="text-indigo-700">600 m²</span></div>
+              <input type="range" id="in-terrain" min="300" max="1200" step="50" value="600" oninput="runCalc()" class="w-full accent-indigo-600"/>
+            </div>
+            <div>
+              <div class="flex justify-between font-semibold mb-1"><span>Règle PLU : Emprise max (%)</span><span id="val-maxpct" class="text-indigo-700">40 %</span></div>
+              <input type="range" id="in-maxpct" min="20" max="70" step="5" value="40" oninput="runCalc()" class="w-full accent-indigo-600"/>
+            </div>
+            <div>
+              <div class="flex justify-between font-semibold mb-1"><span>Maison au sol (emprise)</span><span id="val-maison" class="text-indigo-700">120 m²</span></div>
+              <input type="range" id="in-maison" min="50" max="300" step="10" value="120" oninput="runCalc()" class="w-full accent-indigo-600"/>
+            </div>
+          </div>
+
+          <div class="space-y-3 text-xs">
+            <div>
+              <div class="flex justify-between font-semibold mb-1"><span>Nombre de niveaux (étages)</span><span id="val-niveaux" class="text-indigo-700">2 niveaux (R+1)</span></div>
+              <input type="range" id="in-niveaux" min="1" max="4" step="1" value="2" oninput="runCalc()" class="w-full accent-indigo-600"/>
+            </div>
+            <div>
+              <div class="flex justify-between font-semibold mb-1"><span>Garage accolé</span><span id="val-garage" class="text-indigo-700">30 m²</span></div>
+              <input type="range" id="in-garage" min="0" max="80" step="10" value="30" oninput="runCalc()" class="w-full accent-indigo-600"/>
+            </div>
+            <label class="flex items-center gap-2 pt-1 cursor-pointer">
+              <input type="checkbox" id="in-piscine" checked onchange="runCalc()" class="w-4 h-4 rounded text-indigo-600"/>
+              <span>Ajouter piscine hors-sol &gt; 60 cm (<strong>+40 m²</strong> d'emprise)</span>
+            </label>
+          </div>
+
+          <div id="calc-output" class="rounded-xl p-4 border space-y-2 text-xs">
+            <!-- Rempli par JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- OUTIL 4 : Quiz d'entraînement (8 questions pièges 2026) -->
+      <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-sm space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-lg bg-rose-100 text-rose-700 flex items-center justify-center font-bold">4</span>
+            <div>
+              <h3 class="text-base font-bold text-slate-900">Quiz Examen M1 : Testez vos réflexes juridiques (2026)</h3>
+              <p class="text-xs text-slate-500">8 questions pièges tirées directement du cours et des actualisations 2025-2026.</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-2">
+            <span id="quiz-score" class="px-3 py-1 rounded-full bg-indigo-100 text-indigo-800 text-xs font-bold">Score : 0 / 8</span>
+            <button onclick="resetQuiz()" class="text-xs font-medium px-3 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700">Recommencer</button>
+          </div>
+        </div>
+
+        <div id="quiz-container" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Généré par JS -->
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- JAVASCRIPT INTERACTIF -->
+  <script>
+    // =========================================================================
+    // 1. GESTION DES ONGLETS & ACCORDÉONS
+    // =========================================================================
+    let allExpanded = false;
+
+    function switchTab(tabId) {
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById('panel-' + tabId).classList.remove('hidden');
+
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.remove('border-indigo-600', 'text-indigo-600', 'border-emerald-600', 'text-emerald-700');
+        btn.classList.add('border-transparent', 'text-slate-600');
+      });
+
+      const activeBtn = document.getElementById('tab-' + tabId);
+      activeBtn.classList.remove('border-transparent', 'text-slate-600');
+      if (tabId === 'outils') {
+        activeBtn.classList.add('border-emerald-600', 'text-emerald-700');
+      } else {
+        activeBtn.classList.add('border-indigo-600', 'text-indigo-600');
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleAccordion(btn) {
+      const content = btn.nextElementSibling;
+      const icon = btn.querySelector('.accordion-icon');
+      const isHidden = content.classList.contains('hidden');
+      if (isHidden) {
+        content.classList.remove('hidden');
+        icon.textContent = '−';
+      } else {
+        content.classList.add('hidden');
+        icon.textContent = '+';
+      }
+    }
+
+    function toggleAllAccordions() {
+      const activePanel = document.querySelector('.tab-panel:not(.hidden)');
+      const accordions = activePanel.querySelectorAll('.accordion');
+      allExpanded = !allExpanded;
+      accordions.forEach(acc => {
+        const content = acc.querySelector('.accordion-content');
+        const icon = acc.querySelector('.accordion-icon');
+        if (allExpanded) {
+          content.classList.remove('hidden');
+          icon.textContent = '−';
+        } else {
+          content.classList.add('hidden');
+          icon.textContent = '+';
+        }
+      });
+      document.getElementById('toggleAllBtn').textContent = allExpanded ? 'Tout replier' : 'Tout déplier';
+    }
+
+    // =========================================================================
+    // 2. FRISE HISTORIQUE INTERACTIVE (MODULE 1)
+    // =========================================================================
+    const eras = [
+      {
+        title: "1967 – 1999 : L'ère des POS (LOF 1967, Décentralisation 1983, Littoral/Montagne 85-86)",
+        why: "Créés par la LOF de 1967 (avec ZAC et SDAU) puis transférés aux maires en 1983 (loi Defferre), les POS fixaient les règles de zonage (U, NA, NB, NC, ND) et de constructibilité (COS).",
+        flaw: "Écueil majeur : le « juridisme ». Règlements lourds, souvent recopiés d'une commune à l'autre sans véritable projet d'avenir. Ils n'ont pas su contenir l'étalement urbain ni la banalisation des entrées de ville (corrigée partiellement par la loi Barnier 1995).",
+        transition: "→ Pour sortir de cette logique purement réglementaire, le législateur remplace le POS par le PLU en 2000. Les derniers POS sont devenus caducs au 1er janvier 2021 (sauf survie de 24 mois si un PLU est annulé, L. 174-6)."
+      },
+      {
+        title: "2000 – 2003 : Loi SRU (13 déc. 2000) & Loi Urbanisme et Habitat (2003)",
+        why: "Bascule vers le « droit postmoderne » : création du PLU, du SCoT et du PADD (projet politique) + quota de 20% de logements sociaux (relevé à 25% en 2013). Le règlement devient un outil au service du projet.",
+        flaw: "Faille initiale de 2000 : le PADD était directement opposable aux permis de construire, ce qui créait une énorme insécurité juridique (un texte politique général bloquait des projets concrets).",
+        transition: "→ Dès 2003 (Loi UH), le législateur retire l'opposabilité directe au PADD et détache les Orientations d'Aménagement (futures OAP) en une pièce autonome."
+      },
+      {
+        title: "2010 – 2015 : PLU de 2e génération (Grenelle 2, ALUR 2014, Décret 2015)",
+        why: "Environnementalisation et intercommunalité : Trames vertes et bleues, évaluation environnementale, OAP obligatoires, transfert de principe au PLUi (sauf minorité de blocage), suppression du COS et des tailles minimales de parcelles (ALUR) pour densifier.",
+        flaw: "Le décret de 2015 supprime le cadre rigide des 14 articles (liberté de rédaction, règles qualitatives, OAP sans règlement), ce qui rend parfois les PLU plus complexes à lire et à instruire.",
+        transition: "→ L'empilement des normes locales et nationales pousse ensuite vers des lois de simplification."
+      },
+      {
+        title: "2018 – 2019 : Loi ELAN (23 nov. 2018) & LOM",
+        why: "Objectif : construire plus vite et revitaliser les centres-villes (ORT, PPA, Bail Réel Solidaire). Permet au PLU de créer directement une ZAC (L. 151-7-2) et facilite la transformation de bureaux en logements.",
+        flaw: "Accélère l'aménagement mais ne répond pas encore à l'urgence de l'artificialisation galopante des terres agricoles et naturelles.",
+        transition: "→ La priorité bascule brutalement vers la sobriété foncière en 2021."
+      },
+      {
+        title: "2021 – 2023 : Loi Climat et Résilience (2021), Loi ZAN & Industrie Verte (2023)",
+        why: "PLU de nouvelle génération : cap du ZAN en 2050 et -50% d'ENAF sur 2021-2031. OAP obligatoires (échéancier AU, continuités écologiques). Loi APER (2023) encadre l'agrivoltaïsme. Loi Industrie Verte (2023) crée les PINM.",
+        flaw: "Forte contestation des élus locaux face au calendrier ZAN (d'où la loi ZAN 2023 : garantie rurale 1 ha, reports à 2027/2028) et durcissement du juge qui annule en série les PLUi aux diagnostics démographiques surestimés.",
+        transition: "→ Face à la crise du logement et au rapport sévère de la Cour des comptes (sept. 2024), l'État lance une simplification radicale fin 2025."
+      },
+      {
+        title: "2025 – 2026 : Loi Huwart (26 nov. 2025) & Loi SVE (26 mai 2026)",
+        why: "Lifting à la serpe des procédures : fusion en 2 procédures (Révision si PADD change / Modification unique sinon), généralisation de la PPVE, création du DUU (SCoT+PLUi) et des OAP de renouvellement urbain + OTU, généralisation des dérogations L. 152-6, fin de l'effet interruptif du recours gracieux. Loi SVE 2026 : étend les PINM aux data centers.",
+        flaw: "Failles soulignées par la doctrine : 1) Un PADD vague évite la révision et affaiblit la protection des ENAF ; 2) La PPVE supprime le commissaire enquêteur indépendant ; 3) Le droit de délaissement est vidé de sa force contraignante hors ER.",
+        transition: "→ Vers un droit de l'urbanisme de plus en plus dérogatoire et centré sur la sécurité juridique des projets."
+      }
+    ];
+
+    function showEra(idx) {
+      document.querySelectorAll('.era-btn').forEach((b, i) => {
+        if (i === idx) {
+          b.className = "era-btn text-left p-3 rounded-xl border-2 border-indigo-600 bg-indigo-50 transition";
+        } else {
+          b.className = "era-btn text-left p-3 rounded-xl border border-slate-200 hover:bg-slate-50 transition";
+        }
+      });
+      const e = eras[idx];
+      document.getElementById('era-display').innerHTML = `
+        <h4 class="font-bold text-sm sm:text-base text-slate-900 mb-2">${e.title}</h4>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
+          <div class="bg-white p-3 rounded-lg border border-slate-200">
+            <div class="font-bold text-indigo-700 mb-1">💡 Logique &amp; Apports</div>
+            <p class="text-slate-600 leading-relaxed">${e.why}</p>
+          </div>
+          <div class="bg-white p-3 rounded-lg border border-rose-200">
+            <div class="font-bold text-rose-700 mb-1">⚠️ Failles / Limites</div>
+            <p class="text-slate-600 leading-relaxed">${e.flaw}</p>
+          </div>
+          <div class="bg-white p-3 rounded-lg border border-emerald-200">
+            <div class="font-bold text-emerald-700 mb-1">➡️ Pourquoi on passe à la suite</div>
+            <p class="text-slate-600 leading-relaxed">${e.transition}</p>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 3. SCHÉMA INTERACTIF DES PIÈCES DU PLU(i) (MODULE 2)
+    // =========================================================================
+    const pluPieces = {
+      rp: {
+        title: "Rapport de présentation (L. 151-4 ; R. 151-1 à 5)",
+        badge: "Non opposable aux PC • Motivation du plan",
+        badgeClass: "bg-lime-100 text-lime-800",
+        body: "Expose le diagnostic (démographie, économie, ENAF 10 ans, densification, stationnement), justifie la cohérence des pièces et contient l'évaluation environnementale (séquence ERC).",
+        alert: "Portée redoutable : une insuffisance ou des données obsolètes entraînent l'annulation TOTALE du PLU si elles faussent le PADD (Toulouse 2021, Metz 2025, Montfort 2026)."
+      },
+      padd: {
+        title: "PADD — Projet d'Aménagement et de Développement Durables (L. 151-5)",
+        badge: "Non opposable aux PC • Colonne vertébrale",
+        badgeClass: "bg-emerald-100 text-emerald-800",
+        body: "Exprime le projet politique et fixe les objectifs chiffrés de modération de la consommation d'espace (avec étude de densification préalable). Débat obligatoire ≥ 2 mois avant l'arrêt (ouvre le sursis à statuer).",
+        alert: "Pivot de la loi Huwart (2025) : on passe en Révision uniquement si les orientations du PADD changent. Règlement et OAP doivent être en cohérence globale avec lui."
+      },
+      oap: {
+        title: "OAP — Orientations d'Aménagement et de Programmation (L. 151-6 à 7-3)",
+        badge: "Opposable en COMPATIBILITÉ (L. 152-1)",
+        badgeClass: "bg-orange-100 text-orange-800",
+        body: "Rendent le PADD opérationnel avec souplesse. Obligatoires : échéancier zones AU + continuités écologiques. 4 types : sectorielles, sans règlement (R. 151-8), thématiques/patrimoniales, et renouvellement urbain (2025 + OTU).",
+        alert: "Attention : une OAP trop vague n'est pas normative (Saucier 2017) ; une OAP ne peut pas créer de servitude lourde à la place du règlement (Dos Santos 2010)."
+      },
+      reglement: {
+        title: "Règlement écrit et graphique (L. 151-8 ; R. 151-9 s.)",
+        badge: "Opposable en CONFORMITÉ (L. 152-1)",
+        badgeClass: "bg-indigo-100 text-indigo-800",
+        body: "Délimite les 4 zones (U, AU, A, N) et sous-zonages (ER, EBC...). Fixe en 3 blocs les destinations, la volumétrie/qualité/pleine terre/stationnement et les VRD. Les 2 parties (écrite + graphique) se lisent ensemble.",
+        alert: "Tout ce qui n'est pas interdit est en principe autorisé. Un schéma dans la partie écrite n'est qu'une illustration sans force obligatoire sauf mention expresse (R. 151-11)."
+      },
+      poa: {
+        title: "POA — Programme d'Orientations et d'Actions (L. 151-45)",
+        badge: "Uniquement PLUi-H / PLUi-D • Non opposable",
+        badgeClass: "bg-sky-100 text-sky-800",
+        body: "Regroupe les actions et la programmation financière des volets Habitat (PLH) et/ou Mobilité (PDM) lorsque le PLUi en tient lieu.",
+        alert: "En PLUi-H, un bilan des dispositions habitat doit être dressé tous les 3 ans et transmis au préfet (L. 153-29)."
+      },
+      annexes: {
+        title: "Annexes & Servitudes d'Utilité Publique (L. 151-43, L. 152-7)",
+        badge: "SUP opposables si annexées / publiées GPU",
+        badgeClass: "bg-amber-100 text-amber-800",
+        body: "Contiennent notamment les SUP (PPR, monuments historiques, ZAP, canalisations...), réseaux d'eau/assainissement, périmètres ZAC/DPU.",
+        alert: "Passé un délai d'1 an après approbation du PLU (ou création de la SUP), une SUP non annexée au PLU ou non publiée sur le Géoportail n'est plus opposable aux demandes de PC !"
+      }
+    };
+
+    function selectPluPiece(key) {
+      const p = pluPieces[key];
+      document.getElementById('plu-piece-detail').innerHTML = `
+        <span class="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-bold ${p.badgeClass}">${p.badge}</span>
+        <h4 class="font-extrabold text-slate-900 text-sm">${p.title}</h4>
+        <p class="text-xs text-slate-700 leading-relaxed">${p.body}</p>
+        <div class="bg-white/90 rounded-lg p-2.5 border border-indigo-200 text-xs text-slate-800">
+          <strong>📌 Point clé examen :</strong> ${p.alert}
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 4. SIMULATEUR 1 : RÉVISION VS MODIFICATION (LOI HUWART 2026)
+    // =========================================================================
+    function runEvolutionSim() {
+      const padd = document.getElementById('sim-padd').value;
+      const excWrap = document.getElementById('sim-exc-wrap');
+      const envWrap = document.getElementById('sim-env-wrap');
+      const exc = document.getElementById('sim-exc').value;
+      const env = document.getElementById('sim-env').value;
+      const out = document.getElementById('sim-evo-result');
+
+      if (padd === 'oui') {
+        excWrap.classList.remove('hidden');
+        if (exc === 'non') {
+          envWrap.classList.add('hidden');
+          out.className = "rounded-xl p-4 border border-amber-300 bg-amber-50 text-xs space-y-1.5";
+          out.innerHTML = `
+            <div class="font-extrabold text-amber-900 text-sm">➡️ Procédure requise : RÉVISION (L. 153-31)</div>
+            <p class="text-amber-900"><strong>Pourquoi ?</strong> Le projet modifie les orientations générales du PADD hors exceptions légales.</p>
+            <ul class="list-disc pl-4 text-amber-800 space-y-0.5">
+              <li>Délibération de prescription + concertation obligatoire (L. 103-2).</li>
+              <li><strong>Évaluation environnementale systématique</strong> (avis MRAe 3 mois).</li>
+              <li>Débat PADD (≥ 2 mois avant arrêt) → Arrêt → Avis PPA (3 mois).</li>
+              <li>Public : <strong>Enquête publique</strong> (≥ 30 j) ou <strong>PPVE motivée</strong> (≥ 30 j).</li>
+              <li>Durée observée : <strong>2 à 5 ans</strong> (min. légal ≈ 8-9 mois).</li>
+            </ul>
+          `;
+          return;
+        }
+      } else {
+        excWrap.classList.add('hidden');
+      }
+
+      envWrap.classList.remove('hidden');
+      const isExc = (padd === 'oui' && exc === 'oui');
+      out.className = "rounded-xl p-4 border border-blue-300 bg-blue-50 text-xs space-y-1.5";
+      out.innerHTML = `
+        <div class="font-extrabold text-blue-900 text-sm">➡️ Procédure requise : MODIFICATION UNIQUE (L. 153-36)</div>
+        <p class="text-blue-900"><strong>Pourquoi ?</strong> ${isExc ? "Bien que le PADD soit touché, ce cas bénéficie d'une exception expresse de l'article L. 153-36 (ou art. 194 loi Climat pour le ZAN)." : "Le PADD n'est pas remis en cause (absorbe les anciennes révision allégée et modification simplifiée)."}</p>
+        <ul class="list-disc pl-4 text-blue-800 space-y-0.5">
+          <li>Engagement direct par le <strong>Maire ou Président d'EPCI</strong> (pas de débat PADD ni d'arrêt).</li>
+          <li>Notification aux PPA avant consultation du public (L. 153-40).</li>
+          <li>Public : ${env === 'oui' ? '<strong>PPVE ou Enquête publique obligatoire</strong> (mise à disposition exclue car évaluation environnementale + concertation L. 103-2).' : '<strong>Mise à disposition du public pendant 1 mois</strong> (publicité 8 jours avant), ou PPVE/Enquête facultative.'}</li>
+          <li>⚠️ Si ouverture d'une zone AU : délibération motivée préalable obligatoire (L. 153-38).</li>
+        </ul>
+      `;
+    }
+
+    // =========================================================================
+    // 5. SIMULATEUR 2 : CHANGEMENT DE DESTINATION
+    // =========================================================================
+    function runDestSim() {
+      const [fromCat, fromLabel] = document.getElementById('dest-from').value.split('|');
+      const [toCat, toLabel] = document.getElementById('dest-to').value.split('|');
+      const travaux = document.getElementById('dest-travaux').checked;
+      const out = document.getElementById('sim-dest-result');
+
+      if (fromLabel === toLabel) {
+        out.className = "rounded-xl p-4 border border-slate-200 bg-slate-50 text-xs";
+        out.innerHTML = `<div class="font-bold text-slate-800">Même usage sélectionné.</div><p>Choisissez un usage d'arrivée différent pour tester le circuit de contrôle.</p>`;
+        return;
+      }
+
+      if (travaux) {
+        out.className = "rounded-xl p-4 border border-indigo-300 bg-indigo-50 text-xs space-y-1.5";
+        out.innerHTML = `
+          <div class="font-extrabold text-indigo-900 text-sm">➡️ PERMIS DE CONSTRUIRE obligatoire (R. 421-14, c)</div>
+          <p class="text-indigo-900">Dès qu'un changement d'usage s'accompagne de travaux modifiant les <strong>structures porteuses ou la façade</strong>, un PC est exigé — <strong>même entre deux sous-destinations d'une même destination</strong> !</p>
+          <p class="text-indigo-800">La mairie contrôle la conformité au PLU (ex : linéaire commercial, interdiction d'entrepôt...).</p>
+        `;
+      } else if (fromCat !== toCat) {
+        out.className = "rounded-xl p-4 border border-emerald-300 bg-emerald-50 text-xs space-y-1.5";
+        out.innerHTML = `
+          <div class="font-extrabold text-emerald-900 text-sm">➡️ DÉCLARATION PRÉALABLE obligatoire (R. 421-17, b)</div>
+          <p class="text-emerald-900">On change de <strong>grande destination</strong> (parmi les 5 de l'art. R. 151-27) sans travaux de structure/façade.</p>
+          <p class="text-emerald-800"><strong>Conséquence pratique :</strong> La collectivité est alertée en amont et peut s'opposer au projet si le PLU interdit cette destination dans la zone (ex : jurisprudence <em>Frichti 2023</em> pour bloquer un Dark Store en pied d'immeuble). Sanction sans DP : amende jusqu'à 30 000 € + astreinte 1 000 €/j (L. 481-1).</p>
+        `;
+      } else {
+        out.className = "rounded-xl p-4 border border-amber-300 bg-amber-50 text-xs space-y-1.5";
+        out.innerHTML = `
+          <div class="font-extrabold text-amber-900 text-sm">➡️ AUCUNE FORMALITÉ préalable ! (Même destination)</div>
+          <p class="text-amber-900"><strong>${fromLabel} → ${toLabel}</strong> relèvent de la <strong>même destination</strong> (${fromCat}) et il n'y a pas de travaux de structure/façade.</p>
+          <p class="text-amber-800"><strong>⚠️ Faille pratique :</strong> Même si le PLU interdit la sous-destination d'arrivée (R. 151-30), la mairie n'a pas de contrôle préalable ! Elle ne pourra agir qu'<em>a posteriori</em> par constat d'infraction. (Le Conseil constitutionnel a censuré le projet de soumettre certains changements de sous-destination à DP dans la loi de nov. 2025).</p>
+        `;
+      }
+    }
+
+    // =========================================================================
+    // 6. CALCULATEUR 3 : EMPRISE AU SOL & SURFACE DE PLANCHER
+    // =========================================================================
+    function runCalc() {
+      const terrain = parseInt(document.getElementById('in-terrain').value);
+      const maxPct = parseInt(document.getElementById('in-maxpct').value);
+      const maison = parseInt(document.getElementById('in-maison').value);
+      const niveaux = parseInt(document.getElementById('in-niveaux').value);
+      const garage = parseInt(document.getElementById('in-garage').value);
+      const piscine = document.getElementById('in-piscine').checked ? 40 : 0;
+
+      document.getElementById('val-terrain').textContent = terrain + ' m²';
+      document.getElementById('val-maxpct').textContent = maxPct + ' %';
+      document.getElementById('val-maison').textContent = maison + ' m²';
+      document.getElementById('val-niveaux').textContent = niveaux + (niveaux === 1 ? ' niveau (RDC)' : ' niveaux (R+' + (niveaux - 1) + ')');
+      document.getElementById('val-garage').textContent = garage + ' m²';
+
+      const empriseMax = Math.round(terrain * maxPct / 100);
+      const empriseTotale = maison + garage + piscine;
+      const pctReel = Math.round((empriseTotale / terrain) * 100);
+      // Estimation SDP : maison * niveaux * 0.90 (déduction murs/trémies) — garage exclu de la SDP (stationnement R. 111-22)
+      const sdpEstimee = Math.round(maison * niveaux * 0.9);
+      const conforme = empriseTotale <= empriseMax;
+
+      const out = document.getElementById('calc-output');
+      out.className = `rounded-xl p-4 border space-y-2 text-xs ${conforme ? 'bg-emerald-50 border-emerald-300' : 'bg-rose-50 border-rose-300'}`;
+      out.innerHTML = `
+        <div class="flex items-center justify-between">
+          <span class="font-extrabold text-sm ${conforme ? 'text-emerald-900' : 'text-rose-900'}">
+            ${conforme ? '✅ PROJET CONFORME' : '❌ NON CONFORME (Dépassement)'}
+          </span>
+          <span class="font-bold px-2 py-0.5 rounded ${conforme ? 'bg-emerald-200 text-emerald-900' : 'bg-rose-200 text-rose-900'}">${pctReel}% / ${maxPct}%</span>
+        </div>
+        <div class="w-full bg-white/80 rounded-full h-2.5 overflow-hidden border border-slate-200">
+          <div class="h-2.5 ${conforme ? 'bg-emerald-500' : 'bg-rose-600'}" style="width: ${Math.min(100, Math.round((empriseTotale / empriseMax) * 100))}%"></div>
+        </div>
+        <div class="grid grid-cols-2 gap-2 pt-1">
+          <div class="bg-white/80 p-2 rounded-lg">
+            <div class="text-slate-500">Emprise au sol</div>
+            <div class="font-extrabold text-slate-900 text-sm">${empriseTotale} m² <span class="font-normal text-[11px] text-slate-500">(max ${empriseMax})</span></div>
+          </div>
+          <div class="bg-white/80 p-2 rounded-lg">
+            <div class="text-slate-500">Surface de plancher (est.)</div>
+            <div class="font-extrabold text-indigo-900 text-sm">≈ ${sdpEstimee} m²</div>
+          </div>
+        </div>
+        <p class="text-[11px] text-slate-700 leading-snug">
+          <strong>À retenir :</strong> Le garage et la piscine &gt; 60 cm comptent dans l'<strong>emprise au sol</strong> (vue du ciel), mais <em>pas</em> dans la <strong>surface de plancher</strong> (le stationnement est déduit, R. 111-22). Les étages augmentent la SDP sans changer l'emprise !
+        </p>
+      `;
+    }
+
+    // =========================================================================
+    // 7. QUIZ D'EXAMEN (8 QUESTIONS PIÈGES 2026)
+    // =========================================================================
+    const quizData = [
+      {
+        q: "1. Depuis la loi Huwart (en vigueur le 26 mai 2026), quelle procédure faut-il pour réduire un Espace Boisé Classé (EBC) sans changer le PADD ?",
+        opts: ["Révision générale", "Révision allégée", "Modification unique (L. 153-36)"],
+        ans: 2,
+        exp: "La révision allégée est supprimée ! Dès que les orientations du PADD ne changent pas, la réduction d'une zone A/N ou d'un EBC relève de la modification unique."
+      },
+      {
+        q: "2. Dans un PLUi, une OAP fixe une hauteur chiffrée à 15 mètres. Un permis de construire à 15,80 mètres est-il automatiquement illégal ?",
+        opts: ["Oui, car le chiffre vaut règle de conformité", "Non, même chiffrée l'OAP reste en rapport de compatibilité", "Oui, si c'est une OAP sans règlement"],
+        ans: 1,
+        exp: "CAA Marseille, 3 avr. 2025 : une précision chiffrée ne transforme pas l'OAP en règlement. On apprécie la compatibilité globalement, pas « au mètre près »."
+      },
+      {
+        q: "3. Un propriétaire dont le terrain est dans une ZAC exerce son droit de délaissement après la loi du 26 nov. 2025. La commune refuse d'acheter. Que se passe-t-il ?",
+        opts: ["Le juge de l'expropriation force la vente", "La servitude ZAC devient caduque à 1 an et 3 mois", "Le propriétaire est bloqué : pas de saisine du juge ni de caducité auto"],
+        ans: 2,
+        exp: "Faille majeure de la loi Huwart : le juge n'est saisi qu'en cas de désaccord « sur le prix ». La caducité automatique à 1 an et 3 mois ne joue QUE pour les Emplacements Réservés !"
+      },
+      {
+        q: "4. Un maire peut-il refuser un permis de construire en zone U au seul motif que la commune manque d'eau potable ?",
+        opts: ["Non, la zone U garantit la constructibilité", "Oui, sur le fondement de la salubrité publique (R. 111-2 RNU)", "Uniquement s'il y a un PPR sécheresse"],
+        ans: 1,
+        exp: "CE 1er déc. 2025, n° 493556 : la rareté de la ressource en eau potable caractérise à elle seule une atteinte à la salubrité publique (R. 111-2, règle d'ordre public du RNU)."
+      },
+      {
+        q: "5. Transformer une boulangerie en restaurant sans toucher à la façade ni aux murs porteurs nécessite :",
+        opts: ["Un permis de construire", "Une déclaration préalable", "Aucune formalité d'urbanisme"],
+        ans: 2,
+        exp: "Artisanat/commerce de détail et Restauration appartiennent à la même destination (Commerce et activités de service). Sans travaux de façade/structure, pas de formalité."
+      },
+      {
+        q: "6. Pourquoi le juge a-t-il annulé en totalité le PLUi de Montfort Communauté (CAA Nantes, 22 juill. 2026) ?",
+        opts: ["Oubli de l'avis de la CDPENAF", "Objectifs de consommation d'espace fictifs (+28% en réalité) touchant le PADD", "Absence de PPVE"],
+        ans: 1,
+        exp: "La Cour consacre la sobriété foncière comme exigence autonome. L'erreur affectant les objectifs chiffrés du PADD, la régularisation par modification (L. 600-9) était impossible."
+      },
+      {
+        q: "7. Dans une Opération de Transformation Urbaine (OTU, loi Huwart 2025) adossée à une OAP de renouvellement urbain, la collectivité peut-elle modifier le cahier des charges d'un lotissement ?",
+        opts: ["Oui, même sans l'accord des colotis (L. 442-11)", "Non, jamais sans unanimité des colotis", "Uniquement pour les lotissements de moins de 10 ans"],
+        ans: 0,
+        exp: "C'est l'une des grandes innovations de la loi Huwart (art. 17) pour lever les blocages contractuels à la densification des secteurs pavillonnaires."
+      },
+      {
+        q: "8. Quelle est la sanction si un PLU n'a pas intégré les objectifs ZAN avant le 22 février 2028 ?",
+        opts: ["La commune retombe sous le RNU", "Aucune autorisation d'urbanisme ne peut être délivrée en zone AU", "Une amende de 30 000 € pour la commune"],
+        ans: 1,
+        exp: "Loi Climat 2021 / Loi ZAN 2023 : passé le 22 février 2028, aucune autorisation d'urbanisme ne peut être délivrée dans les zones à urbaniser (AU) du PLU."
+      }
+    ];
+
+    let quizAnswered = {};
+
+    function renderQuiz() {
+      const container = document.getElementById('quiz-container');
+      container.innerHTML = quizData.map((item, qIdx) => `
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex flex-col justify-between space-y-3">
+          <div class="font-bold text-xs text-slate-900 leading-snug">${item.q}</div>
+          <div class="space-y-1.5">
+            ${item.opts.map((opt, oIdx) => `
+              <button onclick="answerQuiz(${qIdx}, ${oIdx})" id="q-${qIdx}-o-${oIdx}" class="w-full text-left px-3 py-2 rounded-lg border border-slate-200 bg-white hover:bg-indigo-50 text-xs text-slate-700 transition">
+                ${opt}
+              </button>
+            `).join('')}
+          </div>
+          <div id="q-exp-${qIdx}" class="hidden text-[11px] p-2.5 rounded-lg leading-relaxed"></div>
+        </div>
+      `).join('');
+      updateScore();
+    }
+
+    function answerQuiz(qIdx, oIdx) {
+      if (quizAnswered[qIdx] !== undefined) return;
+      const item = quizData[qIdx];
+      const correct = (oIdx === item.ans);
+      quizAnswered[qIdx] = correct;
+
+      item.opts.forEach((_, idx) => {
+        const btn = document.getElementById(`q-${qIdx}-o-${idx}`);
+        btn.disabled = true;
+        btn.classList.remove('hover:bg-indigo-50');
+        if (idx === item.ans) {
+          btn.classList.add('bg-emerald-100', 'border-emerald-500', 'text-emerald-900', 'font-bold');
+        } else if (idx === oIdx && !correct) {
+          btn.classList.add('bg-rose-100', 'border-rose-500', 'text-rose-900', 'font-semibold');
+        } else {
+          btn.classList.add('opacity-60');
+        }
+      });
+
+      const exp = document.getElementById(`q-exp-${qIdx}`);
+      exp.classList.remove('hidden');
+      exp.className = `text-[11px] p-2.5 rounded-lg leading-relaxed ${correct ? 'bg-emerald-50 text-emerald-900 border border-emerald-200' : 'bg-rose-50 text-rose-900 border border-rose-200'}`;
+      exp.innerHTML = `<strong>${correct ? '✅ Exact !' : '❌ Piège !'}</strong> ${item.exp}`;
+      updateScore();
+    }
+
+    function updateScore() {
+      const score = Object.values(quizAnswered).filter(Boolean).length;
+      document.getElementById('quiz-score').textContent = `Score : ${score} / ${quizData.length}`;
+    }
+
+    function resetQuiz() {
+      quizAnswered = {};
+      renderQuiz();
+    }
+
+    // Initialisation au chargement
+    window.addEventListener('DOMContentLoaded', () => {
+      showEra(0);
+      selectPluPiece('padd');
+      runEvolutionSim();
+      runDestSim();
+      runCalc();
+      renderQuiz();
+    });
+  </script>
+</body>
+</html>
